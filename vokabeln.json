@@ -2551,51 +2551,51 @@
   },
   {
     "id": 426,
-    "kategorie": "Personalpronomen",
+    "kategorie": "Demonstrativadjektive",
     "it": "questo",
-    "de": "dieser"
+    "de": "dieser (m Einzahl)"
   },
   {
     "id": 427,
-    "kategorie": "Personalpronomen",
+    "kategorie": "Demonstrativadjektive",
     "it": "questa",
-    "de": "diese"
+    "de": "diese (w Einzahl)"
   },
   {
     "id": 428,
-    "kategorie": "Personalpronomen",
+    "kategorie": "Demonstrativadjektive",
     "it": "questi",
-    "de": "diese (Pl. m)"
+    "de": "diese (m Mehrzahl)"
   },
   {
     "id": 429,
-    "kategorie": "Personalpronomen",
+    "kategorie": "Demonstrativadjektive",
     "it": "queste",
-    "de": "diese (Pl. w)"
+    "de": "diese (w Mehrzahl)"
   },
   {
     "id": 430,
-    "kategorie": "Personalpronomen",
+    "kategorie": "Demonstrativadjektive",
     "it": "quello",
-    "de": "jener"
+    "de": "jener (m Einzahl)"
   },
   {
     "id": 431,
-    "kategorie": "Personalpronomen",
+    "kategorie": "Demonstrativadjektive",
     "it": "quella",
-    "de": "jene"
+    "de": "jene (w Einzahl)"
   },
   {
     "id": 432,
-    "kategorie": "Personalpronomen",
+    "kategorie": "Demonstrativadjektive",
     "it": "quelli",
-    "de": "jene (Pl. m)"
+    "de": "jene (m Mehrzahl)"
   },
   {
     "id": 433,
-    "kategorie": "Personalpronomen",
+    "kategorie": "Demonstrativadjektive",
     "it": "quelle",
-    "de": "jene (Pl. w)"
+    "de": "jene (w Mehrzahl)"
   },
   {
     "id": 434,
@@ -3286,5 +3286,5801 @@
     "kategorie": "Unregelmäßige Verben",
     "it": "ridurre",
     "de": "reduzieren"
+  },
+  {
+    "id": 549,
+    "kategorie": "Grundlagen",
+    "it": "come va?",
+    "de": "Wie läuft's?"
+  },
+  {
+    "id": 550,
+    "kategorie": "Grundlagen",
+    "it": "tutto bene?",
+    "de": "Alles gut?"
+  },
+  {
+    "id": 551,
+    "kategorie": "Grundlagen",
+    "it": "benissimo",
+    "de": "sehr gut / bestens"
+  },
+  {
+    "id": 552,
+    "kategorie": "Grundlagen",
+    "it": "non c'è male",
+    "de": "nicht schlecht"
+  },
+  {
+    "id": 553,
+    "kategorie": "Grundlagen",
+    "it": "a domani",
+    "de": "bis morgen"
+  },
+  {
+    "id": 554,
+    "kategorie": "Grundlagen",
+    "it": "a più tardi",
+    "de": "bis nachher"
+  },
+  {
+    "id": 555,
+    "kategorie": "Grundlagen",
+    "it": "alla prossima",
+    "de": "bis zum nächsten Mal"
+  },
+  {
+    "id": 556,
+    "kategorie": "Grundlagen",
+    "it": "buon pomeriggio",
+    "de": "schönen Nachmittag"
+  },
+  {
+    "id": 557,
+    "kategorie": "Grundlagen",
+    "it": "sogni d'oro",
+    "de": "träum schön"
+  },
+  {
+    "id": 558,
+    "kategorie": "Grundlagen",
+    "it": "altrettanto",
+    "de": "gleichfalls"
+  },
+  {
+    "id": 559,
+    "kategorie": "Grundlagen",
+    "it": "anche a te",
+    "de": "dir auch"
+  },
+  {
+    "id": 560,
+    "kategorie": "Grundlagen",
+    "it": "salve",
+    "de": "hallo (höflich)"
+  },
+  {
+    "id": 561,
+    "kategorie": "Grundlagen",
+    "it": "ehi",
+    "de": "he"
+  },
+  {
+    "id": 562,
+    "kategorie": "Grundlagen",
+    "it": "pronto?",
+    "de": "Hallo? (am Telefon)"
+  },
+  {
+    "id": 563,
+    "kategorie": "Grundlagen",
+    "it": "chi parla?",
+    "de": "Wer spricht?"
+  },
+  {
+    "id": 564,
+    "kategorie": "Grundlagen",
+    "it": "dov'è il bagno?",
+    "de": "Wo ist die Toilette?"
+  },
+  {
+    "id": 565,
+    "kategorie": "Grundlagen",
+    "it": "quanto costa?",
+    "de": "Wie viel kostet das?"
+  },
+  {
+    "id": 566,
+    "kategorie": "Grundlagen",
+    "it": "il conto, per favore",
+    "de": "die Rechnung bitte"
+  },
+  {
+    "id": 567,
+    "kategorie": "Grundlagen",
+    "it": "vorrei",
+    "de": "ich hätte gern / ich möchte"
+  },
+  {
+    "id": 568,
+    "kategorie": "Grundlagen",
+    "it": "posso?",
+    "de": "Darf ich?"
+  },
+  {
+    "id": 569,
+    "kategorie": "Grundlagen",
+    "it": "mi scusi",
+    "de": "entschuldigen Sie"
+  },
+  {
+    "id": 570,
+    "kategorie": "Grundlagen",
+    "it": "scusami",
+    "de": "entschuldige"
+  },
+  {
+    "id": 571,
+    "kategorie": "Grundlagen",
+    "it": "figurati",
+    "de": "keine Ursache (du)"
+  },
+  {
+    "id": 572,
+    "kategorie": "Grundlagen",
+    "it": "si figuri",
+    "de": "keine Ursache (Sie)"
+  },
+  {
+    "id": 573,
+    "kategorie": "Grundlagen",
+    "it": "grazie mille",
+    "de": "vielen Dank / tausend Dank"
+  },
+  {
+    "id": 574,
+    "kategorie": "Grundlagen",
+    "it": "grazie di cuore",
+    "de": "herzlichen Dank"
+  },
+  {
+    "id": 575,
+    "kategorie": "Grundlagen",
+    "it": "di niente",
+    "de": "gern geschehen"
+  },
+  {
+    "id": 576,
+    "kategorie": "Grundlagen",
+    "it": "purtroppo",
+    "de": "leider"
+  },
+  {
+    "id": 577,
+    "kategorie": "Grundlagen",
+    "it": "per fortuna",
+    "de": "zum Glück"
+  },
+  {
+    "id": 578,
+    "kategorie": "Grundlagen",
+    "it": "che peccato!",
+    "de": "Wie schade!"
+  },
+  {
+    "id": 579,
+    "kategorie": "Grundlagen",
+    "it": "che bello!",
+    "de": "Wie schön!"
+  },
+  {
+    "id": 580,
+    "kategorie": "Grundlagen",
+    "it": "davvero?",
+    "de": "wirklich? / echt?"
+  },
+  {
+    "id": 581,
+    "kategorie": "Grundlagen",
+    "it": "ovviamente",
+    "de": "selbstverständlich"
+  },
+  {
+    "id": 582,
+    "kategorie": "Grundlagen",
+    "it": "naturalmente",
+    "de": "natürlich"
+  },
+  {
+    "id": 583,
+    "kategorie": "Grundlagen",
+    "it": "esatto",
+    "de": "genau"
+  },
+  {
+    "id": 584,
+    "kategorie": "Grundlagen",
+    "it": "hai ragione",
+    "de": "du hast recht"
+  },
+  {
+    "id": 585,
+    "kategorie": "Grundlagen",
+    "it": "hai torto",
+    "de": "du hast unrecht"
+  },
+  {
+    "id": 586,
+    "kategorie": "Grundlagen",
+    "it": "non lo so",
+    "de": "ich weiß es nicht"
+  },
+  {
+    "id": 587,
+    "kategorie": "Grundlagen",
+    "it": "lo so",
+    "de": "ich weiß es"
+  },
+  {
+    "id": 588,
+    "kategorie": "Grundlagen",
+    "it": "non ho capito",
+    "de": "ich habe nicht verstanden"
+  },
+  {
+    "id": 589,
+    "kategorie": "Grundlagen",
+    "it": "ho capito",
+    "de": "ich habe verstanden"
+  },
+  {
+    "id": 590,
+    "kategorie": "Grundlagen",
+    "it": "parla più piano",
+    "de": "sprechen Sie langsamer"
+  },
+  {
+    "id": 591,
+    "kategorie": "Grundlagen",
+    "it": "come?",
+    "de": "wie bitte?"
+  },
+  {
+    "id": 592,
+    "kategorie": "Grundlagen",
+    "it": "perché?",
+    "de": "warum?"
+  },
+  {
+    "id": 593,
+    "kategorie": "Grundlagen",
+    "it": "quando?",
+    "de": "wann?"
+  },
+  {
+    "id": 594,
+    "kategorie": "Grundlagen",
+    "it": "dove?",
+    "de": "wo?"
+  },
+  {
+    "id": 595,
+    "kategorie": "Grundlagen",
+    "it": "con piacere",
+    "de": "mit Vergnügen"
+  },
+  {
+    "id": 596,
+    "kategorie": "Grundlagen",
+    "it": "volentieri",
+    "de": "gerne"
+  },
+  {
+    "id": 597,
+    "kategorie": "Grundlagen",
+    "it": "assolutamente",
+    "de": "absolut / unbedingt"
+  },
+  {
+    "id": 598,
+    "kategorie": "Grundlagen",
+    "it": "assolutamente no",
+    "de": "auf keinen Fall"
+  },
+  {
+    "id": 599,
+    "kategorie": "Grundlagen",
+    "it": "nessun problema",
+    "de": "kein Problem"
+  },
+  {
+    "id": 600,
+    "kategorie": "Grundlagen",
+    "it": "fa niente",
+    "de": "halb so wild"
+  },
+  {
+    "id": 601,
+    "kategorie": "Grundlagen",
+    "it": "congratulazioni",
+    "de": "Glückwunsch"
+  },
+  {
+    "id": 602,
+    "kategorie": "Grundlagen",
+    "it": "complimenti",
+    "de": "Kompliment / Respekt"
+  },
+  {
+    "id": 603,
+    "kategorie": "Grundlagen",
+    "it": "buone feste",
+    "de": "frohe Feiertage"
+  },
+  {
+    "id": 604,
+    "kategorie": "Grundlagen",
+    "it": "buon Natale",
+    "de": "frohe Weihnachten"
+  },
+  {
+    "id": 605,
+    "kategorie": "Grundlagen",
+    "it": "buon anno",
+    "de": "frohes neues Jahr"
+  },
+  {
+    "id": 606,
+    "kategorie": "Grundlagen",
+    "it": "buona Pasqua",
+    "de": "frohe Ostern"
+  },
+  {
+    "id": 607,
+    "kategorie": "Grundlagen",
+    "it": "condoglianze",
+    "de": "herzliches Beileid"
+  },
+  {
+    "id": 608,
+    "kategorie": "Grundlagen",
+    "it": "in bocca al lupo",
+    "de": "viel Glück (Redewendung)"
+  },
+  {
+    "id": 609,
+    "kategorie": "Grundlagen",
+    "it": "crepi il lupo",
+    "de": "Antwort auf in bocca al lupo"
+  },
+  {
+    "id": 610,
+    "kategorie": "Grundlagen",
+    "it": "ho fame",
+    "de": "ich habe Hunger"
+  },
+  {
+    "id": 611,
+    "kategorie": "Grundlagen",
+    "it": "ho sete",
+    "de": "ich habe Durst"
+  },
+  {
+    "id": 612,
+    "kategorie": "Grundlagen",
+    "it": "ho sonno",
+    "de": "ich bin müde / ich bin schläfrig"
+  },
+  {
+    "id": 613,
+    "kategorie": "Grundlagen",
+    "it": "ho freddo",
+    "de": "mir ist kalt"
+  },
+  {
+    "id": 614,
+    "kategorie": "Grundlagen",
+    "it": "ho caldo",
+    "de": "mir ist warm"
+  },
+  {
+    "id": 615,
+    "kategorie": "Grundlagen",
+    "it": "mi piace",
+    "de": "mir gefällt das"
+  },
+  {
+    "id": 616,
+    "kategorie": "Grundlagen",
+    "it": "non mi piace",
+    "de": "mir gefällt das nicht"
+  },
+  {
+    "id": 617,
+    "kategorie": "Grundlagen",
+    "it": "sono tedesco",
+    "de": "ich bin Deutscher"
+  },
+  {
+    "id": 618,
+    "kategorie": "Grundlagen",
+    "it": "vengo dalla Germania",
+    "de": "ich komme aus Deutschland"
+  },
+  {
+    "id": 619,
+    "kategorie": "Grundlagen",
+    "it": "sono stanco",
+    "de": "ich bin erschöpft"
+  },
+  {
+    "id": 620,
+    "kategorie": "Grundlagen",
+    "it": "sto arrivando",
+    "de": "ich bin unterwegs"
+  },
+  {
+    "id": 621,
+    "kategorie": "Grundlagen",
+    "it": "aspetta!",
+    "de": "warte!"
+  },
+  {
+    "id": 622,
+    "kategorie": "Grundlagen",
+    "it": "andiamo!",
+    "de": "gehen wir! / los!"
+  },
+  {
+    "id": 623,
+    "kategorie": "Grundlagen",
+    "it": "forza!",
+    "de": "los, auf geht's!"
+  },
+  {
+    "id": 624,
+    "kategorie": "Grundlagen",
+    "it": "dai!",
+    "de": "komm schon!"
+  },
+  {
+    "id": 625,
+    "kategorie": "Grundlagen",
+    "it": "basta",
+    "de": "es reicht / genug"
+  },
+  {
+    "id": 626,
+    "kategorie": "Grundlagen",
+    "it": "a destra",
+    "de": "rechts"
+  },
+  {
+    "id": 627,
+    "kategorie": "Grundlagen",
+    "it": "a sinistra",
+    "de": "links"
+  },
+  {
+    "id": 628,
+    "kategorie": "Grundlagen",
+    "it": "sempre dritto",
+    "de": "immer geradeaus"
+  },
+  {
+    "id": 629,
+    "kategorie": "Essen",
+    "it": "colazione",
+    "de": "Frühstück"
+  },
+  {
+    "id": 630,
+    "kategorie": "Essen",
+    "it": "pranzo",
+    "de": "Mittagessen"
+  },
+  {
+    "id": 631,
+    "kategorie": "Essen",
+    "it": "cena",
+    "de": "Abendessen"
+  },
+  {
+    "id": 632,
+    "kategorie": "Essen",
+    "it": "merenda",
+    "de": "Zwischenmahlzeit am Nachmittag"
+  },
+  {
+    "id": 633,
+    "kategorie": "Essen",
+    "it": "spuntino",
+    "de": "Snack / Imbiss"
+  },
+  {
+    "id": 634,
+    "kategorie": "Essen",
+    "it": "antipasto",
+    "de": "Vorspeise"
+  },
+  {
+    "id": 635,
+    "kategorie": "Essen",
+    "it": "primo piatto",
+    "de": "erster Gang"
+  },
+  {
+    "id": 636,
+    "kategorie": "Essen",
+    "it": "secondo piatto",
+    "de": "zweiter Gang / Hauptgericht"
+  },
+  {
+    "id": 637,
+    "kategorie": "Essen",
+    "it": "contorno",
+    "de": "Beilage"
+  },
+  {
+    "id": 638,
+    "kategorie": "Essen",
+    "it": "bevanda",
+    "de": "Getränk"
+  },
+  {
+    "id": 639,
+    "kategorie": "Essen",
+    "it": "panino",
+    "de": "belegtes Brötchen"
+  },
+  {
+    "id": 640,
+    "kategorie": "Essen",
+    "it": "cornetto",
+    "de": "Hörnchen / Croissant"
+  },
+  {
+    "id": 641,
+    "kategorie": "Essen",
+    "it": "focaccia",
+    "de": "Fladenbrot"
+  },
+  {
+    "id": 642,
+    "kategorie": "Essen",
+    "it": "grissini",
+    "de": "Grissini / Brotstangen"
+  },
+  {
+    "id": 643,
+    "kategorie": "Essen",
+    "it": "gnocchi",
+    "de": "Gnocchi / Kartoffelklößchen"
+  },
+  {
+    "id": 644,
+    "kategorie": "Essen",
+    "it": "risotto",
+    "de": "Risotto"
+  },
+  {
+    "id": 645,
+    "kategorie": "Essen",
+    "it": "lasagne",
+    "de": "Lasagne"
+  },
+  {
+    "id": 646,
+    "kategorie": "Essen",
+    "it": "tagliatelle",
+    "de": "Bandnudeln"
+  },
+  {
+    "id": 647,
+    "kategorie": "Essen",
+    "it": "ravioli",
+    "de": "Ravioli / gefüllte Teigtaschen"
+  },
+  {
+    "id": 648,
+    "kategorie": "Essen",
+    "it": "polenta",
+    "de": "Polenta / Maisbrei"
+  },
+  {
+    "id": 649,
+    "kategorie": "Essen",
+    "it": "cotoletta",
+    "de": "Kotelett / Schnitzel"
+  },
+  {
+    "id": 650,
+    "kategorie": "Essen",
+    "it": "bistecca",
+    "de": "Steak"
+  },
+  {
+    "id": 651,
+    "kategorie": "Essen",
+    "it": "arrosto",
+    "de": "Braten"
+  },
+  {
+    "id": 652,
+    "kategorie": "Essen",
+    "it": "polpette",
+    "de": "Fleischbällchen"
+  },
+  {
+    "id": 653,
+    "kategorie": "Essen",
+    "it": "salsiccia",
+    "de": "Bratwurst"
+  },
+  {
+    "id": 654,
+    "kategorie": "Essen",
+    "it": "pancetta",
+    "de": "Bauchspeck"
+  },
+  {
+    "id": 655,
+    "kategorie": "Essen",
+    "it": "mortadella",
+    "de": "Mortadella"
+  },
+  {
+    "id": 656,
+    "kategorie": "Essen",
+    "it": "bresaola",
+    "de": "Bresaola / Rinderschinken"
+  },
+  {
+    "id": 657,
+    "kategorie": "Essen",
+    "it": "agnello",
+    "de": "Lamm"
+  },
+  {
+    "id": 658,
+    "kategorie": "Essen",
+    "it": "vitello",
+    "de": "Kalb"
+  },
+  {
+    "id": 659,
+    "kategorie": "Essen",
+    "it": "coniglio",
+    "de": "Kaninchen"
+  },
+  {
+    "id": 660,
+    "kategorie": "Essen",
+    "it": "tacchino",
+    "de": "Pute"
+  },
+  {
+    "id": 661,
+    "kategorie": "Essen",
+    "it": "anatra",
+    "de": "Ente"
+  },
+  {
+    "id": 662,
+    "kategorie": "Essen",
+    "it": "cozze",
+    "de": "Miesmuscheln"
+  },
+  {
+    "id": 663,
+    "kategorie": "Essen",
+    "it": "vongole",
+    "de": "Venusmuscheln"
+  },
+  {
+    "id": 664,
+    "kategorie": "Essen",
+    "it": "calamari",
+    "de": "Tintenfischringe / Kalmare"
+  },
+  {
+    "id": 665,
+    "kategorie": "Essen",
+    "it": "polpo",
+    "de": "Krake / Oktopus"
+  },
+  {
+    "id": 666,
+    "kategorie": "Essen",
+    "it": "acciughe",
+    "de": "Sardellen"
+  },
+  {
+    "id": 667,
+    "kategorie": "Essen",
+    "it": "branzino",
+    "de": "Wolfsbarsch"
+  },
+  {
+    "id": 668,
+    "kategorie": "Essen",
+    "it": "orata",
+    "de": "Dorade"
+  },
+  {
+    "id": 669,
+    "kategorie": "Essen",
+    "it": "salmone",
+    "de": "Lachs"
+  },
+  {
+    "id": 670,
+    "kategorie": "Essen",
+    "it": "trota",
+    "de": "Forelle"
+  },
+  {
+    "id": 671,
+    "kategorie": "Essen",
+    "it": "merluzzo",
+    "de": "Kabeljau"
+  },
+  {
+    "id": 672,
+    "kategorie": "Essen",
+    "it": "baccalà",
+    "de": "Stockfisch"
+  },
+  {
+    "id": 673,
+    "kategorie": "Essen",
+    "it": "melanzana",
+    "de": "Aubergine"
+  },
+  {
+    "id": 674,
+    "kategorie": "Essen",
+    "it": "zucchina",
+    "de": "Zucchini"
+  },
+  {
+    "id": 675,
+    "kategorie": "Essen",
+    "it": "peperone",
+    "de": "Paprika"
+  },
+  {
+    "id": 676,
+    "kategorie": "Essen",
+    "it": "finocchio",
+    "de": "Fenchel"
+  },
+  {
+    "id": 677,
+    "kategorie": "Essen",
+    "it": "sedano",
+    "de": "Sellerie"
+  },
+  {
+    "id": 678,
+    "kategorie": "Essen",
+    "it": "carciofo",
+    "de": "Artischocke"
+  },
+  {
+    "id": 679,
+    "kategorie": "Essen",
+    "it": "asparagi",
+    "de": "Spargel"
+  },
+  {
+    "id": 680,
+    "kategorie": "Essen",
+    "it": "cavolo",
+    "de": "Kohl"
+  },
+  {
+    "id": 681,
+    "kategorie": "Essen",
+    "it": "cavolfiore",
+    "de": "Blumenkohl"
+  },
+  {
+    "id": 682,
+    "kategorie": "Essen",
+    "it": "broccoli",
+    "de": "Brokkoli"
+  },
+  {
+    "id": 683,
+    "kategorie": "Essen",
+    "it": "zucca",
+    "de": "Kürbis"
+  },
+  {
+    "id": 684,
+    "kategorie": "Essen",
+    "it": "cetriolo",
+    "de": "Gurke"
+  },
+  {
+    "id": 685,
+    "kategorie": "Essen",
+    "it": "ravanello",
+    "de": "Radieschen"
+  },
+  {
+    "id": 686,
+    "kategorie": "Essen",
+    "it": "porro",
+    "de": "Lauch"
+  },
+  {
+    "id": 687,
+    "kategorie": "Essen",
+    "it": "rucola",
+    "de": "Rucola"
+  },
+  {
+    "id": 688,
+    "kategorie": "Essen",
+    "it": "lenticchie",
+    "de": "Linsen"
+  },
+  {
+    "id": 689,
+    "kategorie": "Essen",
+    "it": "ceci",
+    "de": "Kichererbsen"
+  },
+  {
+    "id": 690,
+    "kategorie": "Essen",
+    "it": "olive",
+    "de": "Oliven"
+  },
+  {
+    "id": 691,
+    "kategorie": "Essen",
+    "it": "capperi",
+    "de": "Kapern"
+  },
+  {
+    "id": 692,
+    "kategorie": "Essen",
+    "it": "noce",
+    "de": "Walnuss"
+  },
+  {
+    "id": 693,
+    "kategorie": "Essen",
+    "it": "nocciola",
+    "de": "Haselnuss"
+  },
+  {
+    "id": 694,
+    "kategorie": "Essen",
+    "it": "mandorla",
+    "de": "Mandel"
+  },
+  {
+    "id": 695,
+    "kategorie": "Essen",
+    "it": "pinoli",
+    "de": "Pinienkerne"
+  },
+  {
+    "id": 696,
+    "kategorie": "Essen",
+    "it": "pistacchio",
+    "de": "Pistazie"
+  },
+  {
+    "id": 697,
+    "kategorie": "Essen",
+    "it": "anguria",
+    "de": "Wassermelone"
+  },
+  {
+    "id": 698,
+    "kategorie": "Essen",
+    "it": "melone",
+    "de": "Honigmelone"
+  },
+  {
+    "id": 699,
+    "kategorie": "Essen",
+    "it": "pera",
+    "de": "Birne"
+  },
+  {
+    "id": 700,
+    "kategorie": "Essen",
+    "it": "prugna",
+    "de": "Pflaume"
+  },
+  {
+    "id": 701,
+    "kategorie": "Essen",
+    "it": "albicocca",
+    "de": "Aprikose"
+  },
+  {
+    "id": 702,
+    "kategorie": "Essen",
+    "it": "fico",
+    "de": "Feige"
+  },
+  {
+    "id": 703,
+    "kategorie": "Essen",
+    "it": "lampone",
+    "de": "Himbeere"
+  },
+  {
+    "id": 704,
+    "kategorie": "Essen",
+    "it": "mirtillo",
+    "de": "Heidelbeere"
+  },
+  {
+    "id": 705,
+    "kategorie": "Essen",
+    "it": "ananas",
+    "de": "Ananas"
+  },
+  {
+    "id": 706,
+    "kategorie": "Essen",
+    "it": "mozzarella",
+    "de": "Mozzarella"
+  },
+  {
+    "id": 707,
+    "kategorie": "Essen",
+    "it": "parmigiano",
+    "de": "Parmesan"
+  },
+  {
+    "id": 708,
+    "kategorie": "Essen",
+    "it": "ricotta",
+    "de": "Ricotta / Frischkäse"
+  },
+  {
+    "id": 709,
+    "kategorie": "Zeit",
+    "it": "dopodomani",
+    "de": "übermorgen"
+  },
+  {
+    "id": 710,
+    "kategorie": "Zeit",
+    "it": "l'altro ieri",
+    "de": "vorgestern"
+  },
+  {
+    "id": 711,
+    "kategorie": "Zeit",
+    "it": "stamattina",
+    "de": "heute Morgen"
+  },
+  {
+    "id": 712,
+    "kategorie": "Zeit",
+    "it": "stasera",
+    "de": "heute Abend"
+  },
+  {
+    "id": 713,
+    "kategorie": "Zeit",
+    "it": "stanotte",
+    "de": "heute Nacht"
+  },
+  {
+    "id": 714,
+    "kategorie": "Zeit",
+    "it": "ieri sera",
+    "de": "gestern Abend"
+  },
+  {
+    "id": 715,
+    "kategorie": "Zeit",
+    "it": "domani mattina",
+    "de": "morgen früh"
+  },
+  {
+    "id": 716,
+    "kategorie": "Zeit",
+    "it": "la settimana scorsa",
+    "de": "letzte Woche"
+  },
+  {
+    "id": 717,
+    "kategorie": "Zeit",
+    "it": "la settimana prossima",
+    "de": "nächste Woche"
+  },
+  {
+    "id": 718,
+    "kategorie": "Zeit",
+    "it": "l'anno scorso",
+    "de": "letztes Jahr"
+  },
+  {
+    "id": 719,
+    "kategorie": "Zeit",
+    "it": "l'anno prossimo",
+    "de": "nächstes Jahr"
+  },
+  {
+    "id": 720,
+    "kategorie": "Zeit",
+    "it": "il mese scorso",
+    "de": "letzten Monat"
+  },
+  {
+    "id": 721,
+    "kategorie": "Zeit",
+    "it": "scorso",
+    "de": "vergangen / letzter"
+  },
+  {
+    "id": 722,
+    "kategorie": "Zeit",
+    "it": "prossimo",
+    "de": "nächster / kommender"
+  },
+  {
+    "id": 723,
+    "kategorie": "Zeit",
+    "it": "due giorni fa",
+    "de": "vor zwei Tagen"
+  },
+  {
+    "id": 724,
+    "kategorie": "Zeit",
+    "it": "fra un'ora",
+    "de": "in einer Stunde"
+  },
+  {
+    "id": 725,
+    "kategorie": "Zeit",
+    "it": "fino a",
+    "de": "bis"
+  },
+  {
+    "id": 726,
+    "kategorie": "Zeit",
+    "it": "entro",
+    "de": "bis spätestens / innerhalb"
+  },
+  {
+    "id": 727,
+    "kategorie": "Zeit",
+    "it": "in anticipo",
+    "de": "zu früh / im Voraus"
+  },
+  {
+    "id": 728,
+    "kategorie": "Zeit",
+    "it": "in ritardo",
+    "de": "zu spät / verspätet"
+  },
+  {
+    "id": 729,
+    "kategorie": "Zeit",
+    "it": "puntuale",
+    "de": "pünktlich"
+  },
+  {
+    "id": 730,
+    "kategorie": "Zeit",
+    "it": "in orario",
+    "de": "fahrplanmäßig"
+  },
+  {
+    "id": 731,
+    "kategorie": "Zeit",
+    "it": "un quarto d'ora",
+    "de": "eine Viertelstunde"
+  },
+  {
+    "id": 732,
+    "kategorie": "Zeit",
+    "it": "mezz'ora",
+    "de": "eine halbe Stunde"
+  },
+  {
+    "id": 733,
+    "kategorie": "Zeit",
+    "it": "che ora è?",
+    "de": "Wie spät ist es?"
+  },
+  {
+    "id": 734,
+    "kategorie": "Zeit",
+    "it": "sono le tre",
+    "de": "es ist drei Uhr"
+  },
+  {
+    "id": 735,
+    "kategorie": "Zeit",
+    "it": "è l'una",
+    "de": "es ist ein Uhr"
+  },
+  {
+    "id": 736,
+    "kategorie": "Zeit",
+    "it": "le tre e un quarto",
+    "de": "Viertel nach drei"
+  },
+  {
+    "id": 737,
+    "kategorie": "Zeit",
+    "it": "le quattro meno un quarto",
+    "de": "Viertel vor vier"
+  },
+  {
+    "id": 738,
+    "kategorie": "Zeit",
+    "it": "le due e mezza",
+    "de": "halb drei"
+  },
+  {
+    "id": 739,
+    "kategorie": "Zeit",
+    "it": "decennio",
+    "de": "Jahrzehnt"
+  },
+  {
+    "id": 740,
+    "kategorie": "Zeit",
+    "it": "millennio",
+    "de": "Jahrtausend"
+  },
+  {
+    "id": 741,
+    "kategorie": "Zeit",
+    "it": "trimestre",
+    "de": "Quartal / Vierteljahr"
+  },
+  {
+    "id": 742,
+    "kategorie": "Zeit",
+    "it": "semestre",
+    "de": "Halbjahr"
+  },
+  {
+    "id": 743,
+    "kategorie": "Zeit",
+    "it": "data",
+    "de": "Datum"
+  },
+  {
+    "id": 744,
+    "kategorie": "Zeit",
+    "it": "compleanno",
+    "de": "Geburtstag"
+  },
+  {
+    "id": 745,
+    "kategorie": "Zeit",
+    "it": "anniversario",
+    "de": "Jahrestag / Jubiläum"
+  },
+  {
+    "id": 746,
+    "kategorie": "Zeit",
+    "it": "festa",
+    "de": "Fest / Feiertag"
+  },
+  {
+    "id": 747,
+    "kategorie": "Zeit",
+    "it": "giorno feriale",
+    "de": "Werktag"
+  },
+  {
+    "id": 748,
+    "kategorie": "Zeit",
+    "it": "giorno festivo",
+    "de": "gesetzlicher Feiertag"
+  },
+  {
+    "id": 749,
+    "kategorie": "Zeit",
+    "it": "vacanze",
+    "de": "Urlaub / Ferien"
+  },
+  {
+    "id": 750,
+    "kategorie": "Zeit",
+    "it": "Natale",
+    "de": "Weihnachten"
+  },
+  {
+    "id": 751,
+    "kategorie": "Zeit",
+    "it": "Pasqua",
+    "de": "Ostern"
+  },
+  {
+    "id": 752,
+    "kategorie": "Zeit",
+    "it": "Capodanno",
+    "de": "Neujahr"
+  },
+  {
+    "id": 753,
+    "kategorie": "Zeit",
+    "it": "Ferragosto",
+    "de": "Mariä Himmelfahrt (15. August)"
+  },
+  {
+    "id": 754,
+    "kategorie": "Zeit",
+    "it": "vigilia",
+    "de": "Vorabend / Heiligabend"
+  },
+  {
+    "id": 755,
+    "kategorie": "Zeit",
+    "it": "Epifania",
+    "de": "Dreikönigstag"
+  },
+  {
+    "id": 756,
+    "kategorie": "Zeit",
+    "it": "Carnevale",
+    "de": "Karneval / Fasching"
+  },
+  {
+    "id": 757,
+    "kategorie": "Zeit",
+    "it": "alba",
+    "de": "Morgendämmerung / Sonnenaufgang"
+  },
+  {
+    "id": 758,
+    "kategorie": "Zeit",
+    "it": "tramonto",
+    "de": "Sonnenuntergang"
+  },
+  {
+    "id": 759,
+    "kategorie": "Zeit",
+    "it": "crepuscolo",
+    "de": "Abenddämmerung"
+  },
+  {
+    "id": 760,
+    "kategorie": "Zeit",
+    "it": "mattinata",
+    "de": "Vormittag"
+  },
+  {
+    "id": 761,
+    "kategorie": "Zeit",
+    "it": "serata",
+    "de": "Abend (Dauer)"
+  },
+  {
+    "id": 762,
+    "kategorie": "Zeit",
+    "it": "nottata",
+    "de": "Nacht (Dauer)"
+  },
+  {
+    "id": 763,
+    "kategorie": "Zeit",
+    "it": "giornata",
+    "de": "Tag (Dauer)"
+  },
+  {
+    "id": 764,
+    "kategorie": "Zeit",
+    "it": "annata",
+    "de": "Jahrgang"
+  },
+  {
+    "id": 765,
+    "kategorie": "Zeit",
+    "it": "quotidiano",
+    "de": "täglich"
+  },
+  {
+    "id": 766,
+    "kategorie": "Zeit",
+    "it": "settimanale",
+    "de": "wöchentlich"
+  },
+  {
+    "id": 767,
+    "kategorie": "Zeit",
+    "it": "mensile",
+    "de": "monatlich"
+  },
+  {
+    "id": 768,
+    "kategorie": "Zeit",
+    "it": "annuale",
+    "de": "jährlich"
+  },
+  {
+    "id": 769,
+    "kategorie": "Zeit",
+    "it": "ogni giorno",
+    "de": "jeden Tag"
+  },
+  {
+    "id": 770,
+    "kategorie": "Zeit",
+    "it": "tutti i giorni",
+    "de": "alle Tage"
+  },
+  {
+    "id": 771,
+    "kategorie": "Zeit",
+    "it": "una volta alla settimana",
+    "de": "einmal pro Woche"
+  },
+  {
+    "id": 772,
+    "kategorie": "Zeit",
+    "it": "di solito",
+    "de": "normalerweise"
+  },
+  {
+    "id": 773,
+    "kategorie": "Zeit",
+    "it": "all'improvviso",
+    "de": "plötzlich"
+  },
+  {
+    "id": 774,
+    "kategorie": "Zeit",
+    "it": "immediatamente",
+    "de": "unverzüglich"
+  },
+  {
+    "id": 775,
+    "kategorie": "Zeit",
+    "it": "nel frattempo",
+    "de": "in der Zwischenzeit"
+  },
+  {
+    "id": 776,
+    "kategorie": "Zeit",
+    "it": "intanto",
+    "de": "inzwischen / währenddessen"
+  },
+  {
+    "id": 777,
+    "kategorie": "Zeit",
+    "it": "poi",
+    "de": "dann / danach"
+  },
+  {
+    "id": 778,
+    "kategorie": "Zeit",
+    "it": "infine",
+    "de": "schließlich / zuletzt"
+  },
+  {
+    "id": 779,
+    "kategorie": "Zeit",
+    "it": "finora",
+    "de": "bisher"
+  },
+  {
+    "id": 780,
+    "kategorie": "Zeit",
+    "it": "ormai",
+    "de": "mittlerweile"
+  },
+  {
+    "id": 781,
+    "kategorie": "Zeit",
+    "it": "appena",
+    "de": "gerade erst"
+  },
+  {
+    "id": 782,
+    "kategorie": "Zeit",
+    "it": "all'inizio",
+    "de": "am Anfang"
+  },
+  {
+    "id": 783,
+    "kategorie": "Zeit",
+    "it": "alla fine",
+    "de": "am Ende"
+  },
+  {
+    "id": 784,
+    "kategorie": "Zeit",
+    "it": "a metà",
+    "de": "in der Mitte"
+  },
+  {
+    "id": 785,
+    "kategorie": "Zeit",
+    "it": "di recente",
+    "de": "kürzlich"
+  },
+  {
+    "id": 786,
+    "kategorie": "Zeit",
+    "it": "in futuro",
+    "de": "in Zukunft"
+  },
+  {
+    "id": 787,
+    "kategorie": "Zeit",
+    "it": "in passato",
+    "de": "in der Vergangenheit"
+  },
+  {
+    "id": 788,
+    "kategorie": "Zeit",
+    "it": "un tempo",
+    "de": "früher / einst"
+  },
+  {
+    "id": 789,
+    "kategorie": "Familie",
+    "it": "papà",
+    "de": "Papa"
+  },
+  {
+    "id": 790,
+    "kategorie": "Familie",
+    "it": "mamma",
+    "de": "Mama"
+  },
+  {
+    "id": 791,
+    "kategorie": "Familie",
+    "it": "babbo",
+    "de": "Vati (Toskana)"
+  },
+  {
+    "id": 792,
+    "kategorie": "Familie",
+    "it": "nonni",
+    "de": "Großeltern"
+  },
+  {
+    "id": 793,
+    "kategorie": "Familie",
+    "it": "bisnonni",
+    "de": "Urgroßeltern"
+  },
+  {
+    "id": 794,
+    "kategorie": "Familie",
+    "it": "trisavolo",
+    "de": "Ururgroßvater"
+  },
+  {
+    "id": 795,
+    "kategorie": "Familie",
+    "it": "nipoti",
+    "de": "Enkel (Mehrzahl) / Neffen und Nichten"
+  },
+  {
+    "id": 796,
+    "kategorie": "Familie",
+    "it": "nipotino",
+    "de": "Enkelchen"
+  },
+  {
+    "id": 797,
+    "kategorie": "Familie",
+    "it": "fratellino",
+    "de": "kleiner Bruder"
+  },
+  {
+    "id": 798,
+    "kategorie": "Familie",
+    "it": "sorellina",
+    "de": "kleine Schwester"
+  },
+  {
+    "id": 799,
+    "kategorie": "Familie",
+    "it": "primogenito",
+    "de": "Erstgeborener"
+  },
+  {
+    "id": 800,
+    "kategorie": "Familie",
+    "it": "secondogenito",
+    "de": "Zweitgeborener"
+  },
+  {
+    "id": 801,
+    "kategorie": "Familie",
+    "it": "ultimogenito",
+    "de": "Letztgeborener"
+  },
+  {
+    "id": 802,
+    "kategorie": "Familie",
+    "it": "figlia unica",
+    "de": "Einzelkind (Mädchen)"
+  },
+  {
+    "id": 803,
+    "kategorie": "Familie",
+    "it": "gemelli",
+    "de": "Zwillinge"
+  },
+  {
+    "id": 804,
+    "kategorie": "Familie",
+    "it": "suoceri",
+    "de": "Schwiegereltern"
+  },
+  {
+    "id": 805,
+    "kategorie": "Familie",
+    "it": "consuocero",
+    "de": "Gegenschwiegervater"
+  },
+  {
+    "id": 806,
+    "kategorie": "Familie",
+    "it": "consuocera",
+    "de": "Gegenschwiegermutter"
+  },
+  {
+    "id": 807,
+    "kategorie": "Familie",
+    "it": "cognati",
+    "de": "Schwager (Mehrzahl)"
+  },
+  {
+    "id": 808,
+    "kategorie": "Familie",
+    "it": "zii",
+    "de": "Onkel und Tanten"
+  },
+  {
+    "id": 809,
+    "kategorie": "Familie",
+    "it": "cugini",
+    "de": "Cousins"
+  },
+  {
+    "id": 810,
+    "kategorie": "Familie",
+    "it": "prozio",
+    "de": "Großonkel"
+  },
+  {
+    "id": 811,
+    "kategorie": "Familie",
+    "it": "prozia",
+    "de": "Großtante"
+  },
+  {
+    "id": 812,
+    "kategorie": "Familie",
+    "it": "cugino di secondo grado",
+    "de": "Cousin zweiten Grades"
+  },
+  {
+    "id": 813,
+    "kategorie": "Familie",
+    "it": "padre adottivo",
+    "de": "Adoptivvater"
+  },
+  {
+    "id": 814,
+    "kategorie": "Familie",
+    "it": "madre adottiva",
+    "de": "Adoptivmutter"
+  },
+  {
+    "id": 815,
+    "kategorie": "Familie",
+    "it": "figliastro",
+    "de": "Stiefsohn"
+  },
+  {
+    "id": 816,
+    "kategorie": "Familie",
+    "it": "figliastra",
+    "de": "Stieftochter"
+  },
+  {
+    "id": 817,
+    "kategorie": "Familie",
+    "it": "coniuge",
+    "de": "Ehepartner"
+  },
+  {
+    "id": 818,
+    "kategorie": "Familie",
+    "it": "sposo",
+    "de": "Bräutigam"
+  },
+  {
+    "id": 819,
+    "kategorie": "Familie",
+    "it": "sposa",
+    "de": "Braut"
+  },
+  {
+    "id": 820,
+    "kategorie": "Familie",
+    "it": "sposi",
+    "de": "Brautpaar"
+  },
+  {
+    "id": 821,
+    "kategorie": "Familie",
+    "it": "divorziato",
+    "de": "geschieden"
+  },
+  {
+    "id": 822,
+    "kategorie": "Familie",
+    "it": "separato",
+    "de": "getrennt lebend"
+  },
+  {
+    "id": 823,
+    "kategorie": "Familie",
+    "it": "celibe",
+    "de": "ledig (Mann)"
+  },
+  {
+    "id": 824,
+    "kategorie": "Familie",
+    "it": "nubile",
+    "de": "ledig (Frau)"
+  },
+  {
+    "id": 825,
+    "kategorie": "Familie",
+    "it": "scapolo",
+    "de": "Junggeselle"
+  },
+  {
+    "id": 826,
+    "kategorie": "Familie",
+    "it": "convivente",
+    "de": "Lebensgefährte"
+  },
+  {
+    "id": 827,
+    "kategorie": "Familie",
+    "it": "ex marito",
+    "de": "Exmann"
+  },
+  {
+    "id": 828,
+    "kategorie": "Familie",
+    "it": "ex moglie",
+    "de": "Exfrau"
+  },
+  {
+    "id": 829,
+    "kategorie": "Familie",
+    "it": "fidanzamento",
+    "de": "Verlobung"
+  },
+  {
+    "id": 830,
+    "kategorie": "Familie",
+    "it": "matrimonio",
+    "de": "Hochzeit / Ehe"
+  },
+  {
+    "id": 831,
+    "kategorie": "Familie",
+    "it": "nozze",
+    "de": "Trauung"
+  },
+  {
+    "id": 832,
+    "kategorie": "Familie",
+    "it": "anniversario di matrimonio",
+    "de": "Hochzeitstag"
+  },
+  {
+    "id": 833,
+    "kategorie": "Familie",
+    "it": "luna di miele",
+    "de": "Flitterwochen"
+  },
+  {
+    "id": 834,
+    "kategorie": "Familie",
+    "it": "divorzio",
+    "de": "Scheidung"
+  },
+  {
+    "id": 835,
+    "kategorie": "Familie",
+    "it": "separazione",
+    "de": "Trennung"
+  },
+  {
+    "id": 836,
+    "kategorie": "Familie",
+    "it": "sposarsi",
+    "de": "heiraten"
+  },
+  {
+    "id": 837,
+    "kategorie": "Familie",
+    "it": "fidanzarsi",
+    "de": "sich verloben"
+  },
+  {
+    "id": 838,
+    "kategorie": "Familie",
+    "it": "divorziare",
+    "de": "sich scheiden lassen"
+  },
+  {
+    "id": 839,
+    "kategorie": "Familie",
+    "it": "separarsi",
+    "de": "sich trennen"
+  },
+  {
+    "id": 840,
+    "kategorie": "Familie",
+    "it": "nascita",
+    "de": "Geburt"
+  },
+  {
+    "id": 841,
+    "kategorie": "Familie",
+    "it": "battesimo",
+    "de": "Taufe"
+  },
+  {
+    "id": 842,
+    "kategorie": "Familie",
+    "it": "cresima",
+    "de": "Firmung"
+  },
+  {
+    "id": 843,
+    "kategorie": "Familie",
+    "it": "funerale",
+    "de": "Beerdigung"
+  },
+  {
+    "id": 844,
+    "kategorie": "Familie",
+    "it": "eredità",
+    "de": "Erbe / Erbschaft"
+  },
+  {
+    "id": 845,
+    "kategorie": "Familie",
+    "it": "ereditare",
+    "de": "erben"
+  },
+  {
+    "id": 846,
+    "kategorie": "Familie",
+    "it": "parentela",
+    "de": "Verwandtschaft"
+  },
+  {
+    "id": 847,
+    "kategorie": "Familie",
+    "it": "stirpe",
+    "de": "Sippe / Geschlecht"
+  },
+  {
+    "id": 848,
+    "kategorie": "Familie",
+    "it": "famiglia allargata",
+    "de": "Patchworkfamilie"
+  },
+  {
+    "id": 849,
+    "kategorie": "Familie",
+    "it": "nucleo familiare",
+    "de": "Haushalt / Kernfamilie"
+  },
+  {
+    "id": 850,
+    "kategorie": "Familie",
+    "it": "casa paterna",
+    "de": "Elternhaus"
+  },
+  {
+    "id": 851,
+    "kategorie": "Familie",
+    "it": "cognome",
+    "de": "Nachname"
+  },
+  {
+    "id": 852,
+    "kategorie": "Familie",
+    "it": "nome",
+    "de": "Vorname / Name"
+  },
+  {
+    "id": 853,
+    "kategorie": "Familie",
+    "it": "cognome da nubile",
+    "de": "Mädchenname"
+  },
+  {
+    "id": 854,
+    "kategorie": "Familie",
+    "it": "infanzia",
+    "de": "Kindheit"
+  },
+  {
+    "id": 855,
+    "kategorie": "Familie",
+    "it": "adolescenza",
+    "de": "Jugendalter"
+  },
+  {
+    "id": 856,
+    "kategorie": "Familie",
+    "it": "giovinezza",
+    "de": "Jugend"
+  },
+  {
+    "id": 857,
+    "kategorie": "Familie",
+    "it": "vecchiaia",
+    "de": "Alter (Lebensabschnitt)"
+  },
+  {
+    "id": 858,
+    "kategorie": "Familie",
+    "it": "ragazzo",
+    "de": "Junge"
+  },
+  {
+    "id": 859,
+    "kategorie": "Familie",
+    "it": "ragazza",
+    "de": "Mädchen"
+  },
+  {
+    "id": 860,
+    "kategorie": "Familie",
+    "it": "giovane",
+    "de": "junger Mensch / jung"
+  },
+  {
+    "id": 861,
+    "kategorie": "Familie",
+    "it": "uomo",
+    "de": "Mann / Mensch"
+  },
+  {
+    "id": 862,
+    "kategorie": "Familie",
+    "it": "donna",
+    "de": "Frau"
+  },
+  {
+    "id": 863,
+    "kategorie": "Familie",
+    "it": "signore",
+    "de": "Herr"
+  },
+  {
+    "id": 864,
+    "kategorie": "Familie",
+    "it": "signora",
+    "de": "Dame / Frau (Anrede)"
+  },
+  {
+    "id": 865,
+    "kategorie": "Familie",
+    "it": "signorina",
+    "de": "Fräulein"
+  },
+  {
+    "id": 866,
+    "kategorie": "Familie",
+    "it": "amico",
+    "de": "Freund"
+  },
+  {
+    "id": 867,
+    "kategorie": "Familie",
+    "it": "amica",
+    "de": "Freundin"
+  },
+  {
+    "id": 868,
+    "kategorie": "Familie",
+    "it": "vicino di casa",
+    "de": "Nachbar"
+  },
+  {
+    "id": 869,
+    "kategorie": "Farben",
+    "it": "verde oliva",
+    "de": "Olivgrün"
+  },
+  {
+    "id": 870,
+    "kategorie": "Farben",
+    "it": "verde bottiglia",
+    "de": "Flaschengrün"
+  },
+  {
+    "id": 871,
+    "kategorie": "Farben",
+    "it": "verde smeraldo",
+    "de": "Smaragdgrün"
+  },
+  {
+    "id": 872,
+    "kategorie": "Farben",
+    "it": "verde pisello",
+    "de": "Erbsengrün"
+  },
+  {
+    "id": 873,
+    "kategorie": "Farben",
+    "it": "verde menta",
+    "de": "Mintgrün"
+  },
+  {
+    "id": 874,
+    "kategorie": "Farben",
+    "it": "blu notte",
+    "de": "Nachtblau"
+  },
+  {
+    "id": 875,
+    "kategorie": "Farben",
+    "it": "blu cobalto",
+    "de": "Kobaltblau"
+  },
+  {
+    "id": 876,
+    "kategorie": "Farben",
+    "it": "blu marino",
+    "de": "Marineblau"
+  },
+  {
+    "id": 877,
+    "kategorie": "Farben",
+    "it": "blu petrolio",
+    "de": "Petrolblau"
+  },
+  {
+    "id": 878,
+    "kategorie": "Farben",
+    "it": "blu elettrico",
+    "de": "Stahlblau / Elektroblau"
+  },
+  {
+    "id": 879,
+    "kategorie": "Farben",
+    "it": "azzurro cielo",
+    "de": "Himmelblau"
+  },
+  {
+    "id": 880,
+    "kategorie": "Farben",
+    "it": "rosso fuoco",
+    "de": "Feuerrot"
+  },
+  {
+    "id": 881,
+    "kategorie": "Farben",
+    "it": "rosso ciliegia",
+    "de": "Kirschrot"
+  },
+  {
+    "id": 882,
+    "kategorie": "Farben",
+    "it": "rosso mattone",
+    "de": "Ziegelrot"
+  },
+  {
+    "id": 883,
+    "kategorie": "Farben",
+    "it": "rosso vivo",
+    "de": "Knallrot"
+  },
+  {
+    "id": 884,
+    "kategorie": "Farben",
+    "it": "giallo limone",
+    "de": "Zitronengelb"
+  },
+  {
+    "id": 885,
+    "kategorie": "Farben",
+    "it": "giallo oro",
+    "de": "Goldgelb"
+  },
+  {
+    "id": 886,
+    "kategorie": "Farben",
+    "it": "giallo paglierino",
+    "de": "Strohgelb"
+  },
+  {
+    "id": 887,
+    "kategorie": "Farben",
+    "it": "giallo senape",
+    "de": "Senfgelb"
+  },
+  {
+    "id": 888,
+    "kategorie": "Farben",
+    "it": "ocra",
+    "de": "Ocker"
+  },
+  {
+    "id": 889,
+    "kategorie": "Farben",
+    "it": "salmone",
+    "de": "Lachsfarben"
+  },
+  {
+    "id": 890,
+    "kategorie": "Farben",
+    "it": "corallo",
+    "de": "Korallenrot"
+  },
+  {
+    "id": 891,
+    "kategorie": "Farben",
+    "it": "albicocca",
+    "de": "Apricot"
+  },
+  {
+    "id": 892,
+    "kategorie": "Farben",
+    "it": "prugna",
+    "de": "Pflaumenblau"
+  },
+  {
+    "id": 893,
+    "kategorie": "Farben",
+    "it": "melanzana",
+    "de": "Aubergine (Farbton)"
+  },
+  {
+    "id": 894,
+    "kategorie": "Farben",
+    "it": "vinaccia",
+    "de": "Weinrot"
+  },
+  {
+    "id": 895,
+    "kategorie": "Farben",
+    "it": "amaranto",
+    "de": "Amarant"
+  },
+  {
+    "id": 896,
+    "kategorie": "Farben",
+    "it": "scarlatto",
+    "de": "Scharlachrot"
+  },
+  {
+    "id": 897,
+    "kategorie": "Farben",
+    "it": "vermiglio",
+    "de": "Zinnoberrot"
+  },
+  {
+    "id": 898,
+    "kategorie": "Farben",
+    "it": "cremisi",
+    "de": "Karmesinrot"
+  },
+  {
+    "id": 899,
+    "kategorie": "Farben",
+    "it": "ruggine",
+    "de": "Rostfarben"
+  },
+  {
+    "id": 900,
+    "kategorie": "Farben",
+    "it": "rame",
+    "de": "Kupferfarben"
+  },
+  {
+    "id": 901,
+    "kategorie": "Farben",
+    "it": "ottone",
+    "de": "Messingfarben"
+  },
+  {
+    "id": 902,
+    "kategorie": "Farben",
+    "it": "terracotta",
+    "de": "Terrakotta"
+  },
+  {
+    "id": 903,
+    "kategorie": "Farben",
+    "it": "cioccolato",
+    "de": "Schokoladenbraun"
+  },
+  {
+    "id": 904,
+    "kategorie": "Farben",
+    "it": "caffellatte",
+    "de": "Milchkaffeebraun"
+  },
+  {
+    "id": 905,
+    "kategorie": "Farben",
+    "it": "nocciola",
+    "de": "Haselnussbraun"
+  },
+  {
+    "id": 906,
+    "kategorie": "Farben",
+    "it": "castano",
+    "de": "Kastanienbraun"
+  },
+  {
+    "id": 907,
+    "kategorie": "Farben",
+    "it": "biondo",
+    "de": "blond"
+  },
+  {
+    "id": 908,
+    "kategorie": "Farben",
+    "it": "tortora",
+    "de": "Taupe"
+  },
+  {
+    "id": 909,
+    "kategorie": "Farben",
+    "it": "ecrù",
+    "de": "Naturfarben / Ecru"
+  },
+  {
+    "id": 910,
+    "kategorie": "Farben",
+    "it": "sabbia",
+    "de": "Sandfarben"
+  },
+  {
+    "id": 911,
+    "kategorie": "Farben",
+    "it": "panna",
+    "de": "Cremeweiß"
+  },
+  {
+    "id": 912,
+    "kategorie": "Farben",
+    "it": "perla",
+    "de": "Perlweiß"
+  },
+  {
+    "id": 913,
+    "kategorie": "Farben",
+    "it": "antracite",
+    "de": "Anthrazit"
+  },
+  {
+    "id": 914,
+    "kategorie": "Farben",
+    "it": "grigio perla",
+    "de": "Perlgrau"
+  },
+  {
+    "id": 915,
+    "kategorie": "Farben",
+    "it": "grigio fumo",
+    "de": "Rauchgrau"
+  },
+  {
+    "id": 916,
+    "kategorie": "Farben",
+    "it": "nero corvino",
+    "de": "Rabenschwarz"
+  },
+  {
+    "id": 917,
+    "kategorie": "Farben",
+    "it": "bianco neve",
+    "de": "Schneeweiß"
+  },
+  {
+    "id": 918,
+    "kategorie": "Farben",
+    "it": "bianco latte",
+    "de": "Milchweiß"
+  },
+  {
+    "id": 919,
+    "kategorie": "Farben",
+    "it": "rosa antico",
+    "de": "Altrosa"
+  },
+  {
+    "id": 920,
+    "kategorie": "Farben",
+    "it": "rosa cipria",
+    "de": "Puderrosa"
+  },
+  {
+    "id": 921,
+    "kategorie": "Farben",
+    "it": "rosa shocking",
+    "de": "Pink"
+  },
+  {
+    "id": 922,
+    "kategorie": "Farben",
+    "it": "glicine",
+    "de": "Glyzinienblau"
+  },
+  {
+    "id": 923,
+    "kategorie": "Farben",
+    "it": "lavanda",
+    "de": "Lavendel"
+  },
+  {
+    "id": 924,
+    "kategorie": "Farben",
+    "it": "malva",
+    "de": "Malve"
+  },
+  {
+    "id": 925,
+    "kategorie": "Farben",
+    "it": "ametista",
+    "de": "Amethystfarben"
+  },
+  {
+    "id": 926,
+    "kategorie": "Farben",
+    "it": "zaffiro",
+    "de": "Saphirblau"
+  },
+  {
+    "id": 927,
+    "kategorie": "Farben",
+    "it": "rubino",
+    "de": "Rubinrot"
+  },
+  {
+    "id": 928,
+    "kategorie": "Farben",
+    "it": "giada",
+    "de": "Jadegrün"
+  },
+  {
+    "id": 929,
+    "kategorie": "Farben",
+    "it": "ambra",
+    "de": "Bernsteinfarben"
+  },
+  {
+    "id": 930,
+    "kategorie": "Farben",
+    "it": "acquamarina",
+    "de": "Aquamarin"
+  },
+  {
+    "id": 931,
+    "kategorie": "Farben",
+    "it": "ottanio",
+    "de": "Blaugrün / Petrol"
+  },
+  {
+    "id": 932,
+    "kategorie": "Farben",
+    "it": "color carne",
+    "de": "Hautfarben"
+  },
+  {
+    "id": 933,
+    "kategorie": "Farben",
+    "it": "color cuoio",
+    "de": "Lederfarben"
+  },
+  {
+    "id": 934,
+    "kategorie": "Farben",
+    "it": "incolore",
+    "de": "farblos"
+  },
+  {
+    "id": 935,
+    "kategorie": "Farben",
+    "it": "monocromatico",
+    "de": "monochrom"
+  },
+  {
+    "id": 936,
+    "kategorie": "Farben",
+    "it": "bicolore",
+    "de": "zweifarbig"
+  },
+  {
+    "id": 937,
+    "kategorie": "Farben",
+    "it": "variopinto",
+    "de": "kunterbunt"
+  },
+  {
+    "id": 938,
+    "kategorie": "Farben",
+    "it": "maculato",
+    "de": "gefleckt"
+  },
+  {
+    "id": 939,
+    "kategorie": "Farben",
+    "it": "tigrato",
+    "de": "getigert"
+  },
+  {
+    "id": 940,
+    "kategorie": "Farben",
+    "it": "sfumato",
+    "de": "verlaufend"
+  },
+  {
+    "id": 941,
+    "kategorie": "Farben",
+    "it": "fosforescente",
+    "de": "nachleuchtend"
+  },
+  {
+    "id": 942,
+    "kategorie": "Farben",
+    "it": "fluorescente",
+    "de": "neonfarben"
+  },
+  {
+    "id": 943,
+    "kategorie": "Farben",
+    "it": "metallizzato",
+    "de": "metallic"
+  },
+  {
+    "id": 944,
+    "kategorie": "Farben",
+    "it": "satinato",
+    "de": "satiniert"
+  },
+  {
+    "id": 945,
+    "kategorie": "Farben",
+    "it": "cangiante",
+    "de": "changierend"
+  },
+  {
+    "id": 946,
+    "kategorie": "Farben",
+    "it": "striato",
+    "de": "gemasert"
+  },
+  {
+    "id": 947,
+    "kategorie": "Farben",
+    "it": "pallido",
+    "de": "blass"
+  },
+  {
+    "id": 948,
+    "kategorie": "Farben",
+    "it": "tenue",
+    "de": "zart / dezent"
+  },
+  {
+    "id": 950,
+    "kategorie": "Personalpronomen",
+    "it": "vostro",
+    "de": "euer"
+  },
+  {
+    "id": 951,
+    "kategorie": "Personalpronomen",
+    "it": "con me",
+    "de": "mit mir"
+  },
+  {
+    "id": 952,
+    "kategorie": "Personalpronomen",
+    "it": "con te",
+    "de": "mit dir"
+  },
+  {
+    "id": 953,
+    "kategorie": "Personalpronomen",
+    "it": "con lui",
+    "de": "mit ihm"
+  },
+  {
+    "id": 954,
+    "kategorie": "Personalpronomen",
+    "it": "con lei",
+    "de": "mit ihr"
+  },
+  {
+    "id": 955,
+    "kategorie": "Personalpronomen",
+    "it": "con noi",
+    "de": "mit uns"
+  },
+  {
+    "id": 956,
+    "kategorie": "Personalpronomen",
+    "it": "con voi",
+    "de": "mit euch"
+  },
+  {
+    "id": 957,
+    "kategorie": "Personalpronomen",
+    "it": "con loro",
+    "de": "mit ihnen"
+  },
+  {
+    "id": 958,
+    "kategorie": "Personalpronomen",
+    "it": "per me",
+    "de": "für mich"
+  },
+  {
+    "id": 959,
+    "kategorie": "Personalpronomen",
+    "it": "per te",
+    "de": "für dich"
+  },
+  {
+    "id": 960,
+    "kategorie": "Personalpronomen",
+    "it": "senza di me",
+    "de": "ohne mich"
+  },
+  {
+    "id": 961,
+    "kategorie": "Personalpronomen",
+    "it": "senza di te",
+    "de": "ohne dich"
+  },
+  {
+    "id": 962,
+    "kategorie": "Personalpronomen",
+    "it": "secondo me",
+    "de": "meiner Meinung nach"
+  },
+  {
+    "id": 963,
+    "kategorie": "Personalpronomen",
+    "it": "secondo te",
+    "de": "deiner Meinung nach"
+  },
+  {
+    "id": 964,
+    "kategorie": "Personalpronomen",
+    "it": "tocca a me",
+    "de": "ich bin dran"
+  },
+  {
+    "id": 965,
+    "kategorie": "Personalpronomen",
+    "it": "tocca a te",
+    "de": "du bist dran"
+  },
+  {
+    "id": 966,
+    "kategorie": "Personalpronomen",
+    "it": "anch'io",
+    "de": "ich auch"
+  },
+  {
+    "id": 967,
+    "kategorie": "Personalpronomen",
+    "it": "neanch'io",
+    "de": "ich auch nicht"
+  },
+  {
+    "id": 968,
+    "kategorie": "Personalpronomen",
+    "it": "io stesso",
+    "de": "ich selbst"
+  },
+  {
+    "id": 969,
+    "kategorie": "Personalpronomen",
+    "it": "me stesso",
+    "de": "mich selbst"
+  },
+  {
+    "id": 970,
+    "kategorie": "Personalpronomen",
+    "it": "te stesso",
+    "de": "dich selbst"
+  },
+  {
+    "id": 971,
+    "kategorie": "Personalpronomen",
+    "it": "se stesso",
+    "de": "sich selbst"
+  },
+  {
+    "id": 972,
+    "kategorie": "Personalpronomen",
+    "it": "noi stessi",
+    "de": "wir selbst"
+  },
+  {
+    "id": 973,
+    "kategorie": "Personalpronomen",
+    "it": "me lo",
+    "de": "es mir / ihn mir"
+  },
+  {
+    "id": 974,
+    "kategorie": "Personalpronomen",
+    "it": "me la",
+    "de": "sie mir (Einzahl)"
+  },
+  {
+    "id": 975,
+    "kategorie": "Personalpronomen",
+    "it": "me li",
+    "de": "sie mir (Mehrzahl m.)"
+  },
+  {
+    "id": 976,
+    "kategorie": "Personalpronomen",
+    "it": "me ne",
+    "de": "mir davon"
+  },
+  {
+    "id": 977,
+    "kategorie": "Personalpronomen",
+    "it": "te lo",
+    "de": "es dir / ihn dir"
+  },
+  {
+    "id": 978,
+    "kategorie": "Personalpronomen",
+    "it": "te la",
+    "de": "sie dir (Einzahl)"
+  },
+  {
+    "id": 979,
+    "kategorie": "Personalpronomen",
+    "it": "te ne",
+    "de": "dir davon"
+  },
+  {
+    "id": 980,
+    "kategorie": "Personalpronomen",
+    "it": "glielo",
+    "de": "es ihm / es ihr"
+  },
+  {
+    "id": 981,
+    "kategorie": "Personalpronomen",
+    "it": "gliela",
+    "de": "sie ihm (Einzahl)"
+  },
+  {
+    "id": 982,
+    "kategorie": "Personalpronomen",
+    "it": "glieli",
+    "de": "sie ihm (Mehrzahl m.)"
+  },
+  {
+    "id": 983,
+    "kategorie": "Personalpronomen",
+    "it": "gliele",
+    "de": "sie ihm (Mehrzahl w.)"
+  },
+  {
+    "id": 984,
+    "kategorie": "Personalpronomen",
+    "it": "gliene",
+    "de": "ihm davon"
+  },
+  {
+    "id": 985,
+    "kategorie": "Personalpronomen",
+    "it": "ce lo",
+    "de": "es uns"
+  },
+  {
+    "id": 986,
+    "kategorie": "Personalpronomen",
+    "it": "ce la",
+    "de": "sie uns (Einzahl)"
+  },
+  {
+    "id": 987,
+    "kategorie": "Personalpronomen",
+    "it": "ce ne",
+    "de": "uns davon"
+  },
+  {
+    "id": 988,
+    "kategorie": "Personalpronomen",
+    "it": "ve lo",
+    "de": "es euch"
+  },
+  {
+    "id": 989,
+    "kategorie": "Personalpronomen",
+    "it": "ve la",
+    "de": "sie euch (Einzahl)"
+  },
+  {
+    "id": 990,
+    "kategorie": "Personalpronomen",
+    "it": "ve ne",
+    "de": "euch davon"
+  },
+  {
+    "id": 991,
+    "kategorie": "Personalpronomen",
+    "it": "te lo do",
+    "de": "ich gebe es dir"
+  },
+  {
+    "id": 992,
+    "kategorie": "Personalpronomen",
+    "it": "glielo dico",
+    "de": "ich sage es ihm"
+  },
+  {
+    "id": 993,
+    "kategorie": "Personalpronomen",
+    "it": "me lo dai?",
+    "de": "gibst du es mir?"
+  },
+  {
+    "id": 994,
+    "kategorie": "Personalpronomen",
+    "it": "dammelo",
+    "de": "gib es mir"
+  },
+  {
+    "id": 995,
+    "kategorie": "Personalpronomen",
+    "it": "dimmi",
+    "de": "sag mir"
+  },
+  {
+    "id": 996,
+    "kategorie": "Personalpronomen",
+    "it": "fammi vedere",
+    "de": "lass mich sehen"
+  },
+  {
+    "id": 997,
+    "kategorie": "Personalpronomen",
+    "it": "chiamami",
+    "de": "ruf mich an"
+  },
+  {
+    "id": 998,
+    "kategorie": "Personalpronomen",
+    "it": "aiutaci",
+    "de": "hilf uns"
+  },
+  {
+    "id": 999,
+    "kategorie": "Personalpronomen",
+    "it": "ci penso io",
+    "de": "ich kümmere mich darum"
+  },
+  {
+    "id": 1000,
+    "kategorie": "Personalpronomen",
+    "it": "ne voglio tre",
+    "de": "ich will drei davon"
+  },
+  {
+    "id": 1001,
+    "kategorie": "Personalpronomen",
+    "it": "ci vado",
+    "de": "ich gehe dorthin"
+  },
+  {
+    "id": 1002,
+    "kategorie": "Personalpronomen",
+    "it": "ti voglio bene",
+    "de": "ich hab dich lieb"
+  },
+  {
+    "id": 1003,
+    "kategorie": "Personalpronomen",
+    "it": "mi manchi",
+    "de": "du fehlst mir"
+  },
+  {
+    "id": 1004,
+    "kategorie": "Personalpronomen",
+    "it": "il mio",
+    "de": "meiner"
+  },
+  {
+    "id": 1005,
+    "kategorie": "Personalpronomen",
+    "it": "la mia",
+    "de": "meine (Einzahl w.)"
+  },
+  {
+    "id": 1006,
+    "kategorie": "Personalpronomen",
+    "it": "mie",
+    "de": "meine (Mehrzahl w.)"
+  },
+  {
+    "id": 1007,
+    "kategorie": "Personalpronomen",
+    "it": "nostra",
+    "de": "unsere (Einzahl w.)"
+  },
+  {
+    "id": 1008,
+    "kategorie": "Personalpronomen",
+    "it": "nostri",
+    "de": "unsere (Mehrzahl m.)"
+  },
+  {
+    "id": 1009,
+    "kategorie": "Personalpronomen",
+    "it": "nostre",
+    "de": "unsere (Mehrzahl w.)"
+  },
+  {
+    "id": 1010,
+    "kategorie": "Personalpronomen",
+    "it": "vostra",
+    "de": "eure (Einzahl w.)"
+  },
+  {
+    "id": 1011,
+    "kategorie": "Personalpronomen",
+    "it": "vostri",
+    "de": "eure (Mehrzahl m.)"
+  },
+  {
+    "id": 1012,
+    "kategorie": "Personalpronomen",
+    "it": "vostre",
+    "de": "eure (Mehrzahl w.)"
+  },
+  {
+    "id": 1013,
+    "kategorie": "Personalpronomen",
+    "it": "tue",
+    "de": "deine (Mehrzahl w.)"
+  },
+  {
+    "id": 1014,
+    "kategorie": "Personalpronomen",
+    "it": "sue",
+    "de": "seine / ihre (Mehrzahl w.)"
+  },
+  {
+    "id": 1015,
+    "kategorie": "Personalpronomen",
+    "it": "il loro",
+    "de": "ihrer (von ihnen)"
+  },
+  {
+    "id": 1016,
+    "kategorie": "Personalpronomen",
+    "it": "ciò",
+    "de": "das"
+  },
+  {
+    "id": 1017,
+    "kategorie": "Personalpronomen",
+    "it": "ciò che",
+    "de": "das was"
+  },
+  {
+    "id": 1018,
+    "kategorie": "Personalpronomen",
+    "it": "colui che",
+    "de": "derjenige der"
+  },
+  {
+    "id": 1019,
+    "kategorie": "Personalpronomen",
+    "it": "colei che",
+    "de": "diejenige die"
+  },
+  {
+    "id": 1020,
+    "kategorie": "Personalpronomen",
+    "it": "coloro che",
+    "de": "diejenigen die"
+  },
+  {
+    "id": 1021,
+    "kategorie": "Personalpronomen",
+    "it": "di cui",
+    "de": "von dem / dessen"
+  },
+  {
+    "id": 1022,
+    "kategorie": "Personalpronomen",
+    "it": "a cui",
+    "de": "dem / an den"
+  },
+  {
+    "id": 1023,
+    "kategorie": "Personalpronomen",
+    "it": "con cui",
+    "de": "mit dem"
+  },
+  {
+    "id": 1024,
+    "kategorie": "Personalpronomen",
+    "it": "per cui",
+    "de": "weshalb / für den"
+  },
+  {
+    "id": 1025,
+    "kategorie": "Personalpronomen",
+    "it": "la quale",
+    "de": "welche (Relativpronomen w.)"
+  },
+  {
+    "id": 1026,
+    "kategorie": "Personalpronomen",
+    "it": "i quali",
+    "de": "welche (Relativpronomen m. Mehrzahl)"
+  },
+  {
+    "id": 1027,
+    "kategorie": "Personalpronomen",
+    "it": "le quali",
+    "de": "welche (Relativpronomen w. Mehrzahl)"
+  },
+  {
+    "id": 1028,
+    "kategorie": "Personalpronomen",
+    "it": "quali",
+    "de": "welche (Fragewort Mehrzahl)"
+  },
+  {
+    "id": 1031,
+    "kategorie": "Zahlen",
+    "it": "dodici",
+    "de": "zwölf"
+  },
+  {
+    "id": 1032,
+    "kategorie": "Zahlen",
+    "it": "ventitré",
+    "de": "dreiundzwanzig"
+  },
+  {
+    "id": 1033,
+    "kategorie": "Zahlen",
+    "it": "ventiquattro",
+    "de": "vierundzwanzig"
+  },
+  {
+    "id": 1034,
+    "kategorie": "Zahlen",
+    "it": "ventisei",
+    "de": "sechsundzwanzig"
+  },
+  {
+    "id": 1035,
+    "kategorie": "Zahlen",
+    "it": "ventisette",
+    "de": "siebenundzwanzig"
+  },
+  {
+    "id": 1036,
+    "kategorie": "Zahlen",
+    "it": "ventotto",
+    "de": "achtundzwanzig"
+  },
+  {
+    "id": 1037,
+    "kategorie": "Zahlen",
+    "it": "ventinove",
+    "de": "neunundzwanzig"
+  },
+  {
+    "id": 1038,
+    "kategorie": "Zahlen",
+    "it": "trentadue",
+    "de": "zweiunddreißig"
+  },
+  {
+    "id": 1039,
+    "kategorie": "Zahlen",
+    "it": "trentatré",
+    "de": "dreiunddreißig"
+  },
+  {
+    "id": 1040,
+    "kategorie": "Zahlen",
+    "it": "trentotto",
+    "de": "achtunddreißig"
+  },
+  {
+    "id": 1041,
+    "kategorie": "Zahlen",
+    "it": "quarantuno",
+    "de": "einundvierzig"
+  },
+  {
+    "id": 1042,
+    "kategorie": "Zahlen",
+    "it": "quarantacinque",
+    "de": "fünfundvierzig"
+  },
+  {
+    "id": 1043,
+    "kategorie": "Zahlen",
+    "it": "cinquantuno",
+    "de": "einundfünfzig"
+  },
+  {
+    "id": 1044,
+    "kategorie": "Zahlen",
+    "it": "cinquantacinque",
+    "de": "fünfundfünfzig"
+  },
+  {
+    "id": 1045,
+    "kategorie": "Zahlen",
+    "it": "sessantasette",
+    "de": "siebenundsechzig"
+  },
+  {
+    "id": 1046,
+    "kategorie": "Zahlen",
+    "it": "settantadue",
+    "de": "zweiundsiebzig"
+  },
+  {
+    "id": 1047,
+    "kategorie": "Zahlen",
+    "it": "settantotto",
+    "de": "achtundsiebzig"
+  },
+  {
+    "id": 1048,
+    "kategorie": "Zahlen",
+    "it": "ottantuno",
+    "de": "einundachtzig"
+  },
+  {
+    "id": 1049,
+    "kategorie": "Zahlen",
+    "it": "ottantotto",
+    "de": "achtundachtzig"
+  },
+  {
+    "id": 1050,
+    "kategorie": "Zahlen",
+    "it": "novantanove",
+    "de": "neunundneunzig"
+  },
+  {
+    "id": 1051,
+    "kategorie": "Zahlen",
+    "it": "centodieci",
+    "de": "hundertzehn"
+  },
+  {
+    "id": 1052,
+    "kategorie": "Zahlen",
+    "it": "centocinquanta",
+    "de": "hundertfünfzig"
+  },
+  {
+    "id": 1053,
+    "kategorie": "Zahlen",
+    "it": "centottanta",
+    "de": "hundertachtzig"
+  },
+  {
+    "id": 1054,
+    "kategorie": "Zahlen",
+    "it": "quattrocento",
+    "de": "vierhundert"
+  },
+  {
+    "id": 1055,
+    "kategorie": "Zahlen",
+    "it": "seicento",
+    "de": "sechshundert"
+  },
+  {
+    "id": 1056,
+    "kategorie": "Zahlen",
+    "it": "settecento",
+    "de": "siebenhundert"
+  },
+  {
+    "id": 1057,
+    "kategorie": "Zahlen",
+    "it": "ottocento",
+    "de": "achthundert"
+  },
+  {
+    "id": 1058,
+    "kategorie": "Zahlen",
+    "it": "novecento",
+    "de": "neunhundert"
+  },
+  {
+    "id": 1059,
+    "kategorie": "Zahlen",
+    "it": "millecinquecento",
+    "de": "tausendfünfhundert"
+  },
+  {
+    "id": 1060,
+    "kategorie": "Zahlen",
+    "it": "tremila",
+    "de": "dreitausend"
+  },
+  {
+    "id": 1061,
+    "kategorie": "Zahlen",
+    "it": "cinquemila",
+    "de": "fünftausend"
+  },
+  {
+    "id": 1062,
+    "kategorie": "Zahlen",
+    "it": "due milioni",
+    "de": "zwei Millionen"
+  },
+  {
+    "id": 1063,
+    "kategorie": "Zahlen",
+    "it": "un milione e mezzo",
+    "de": "anderthalb Millionen"
+  },
+  {
+    "id": 1064,
+    "kategorie": "Zahlen",
+    "it": "undicesimo",
+    "de": "elfter"
+  },
+  {
+    "id": 1065,
+    "kategorie": "Zahlen",
+    "it": "dodicesimo",
+    "de": "zwölfter"
+  },
+  {
+    "id": 1066,
+    "kategorie": "Zahlen",
+    "it": "tredicesimo",
+    "de": "dreizehnter"
+  },
+  {
+    "id": 1067,
+    "kategorie": "Zahlen",
+    "it": "quattordicesimo",
+    "de": "vierzehnter"
+  },
+  {
+    "id": 1068,
+    "kategorie": "Zahlen",
+    "it": "quindicesimo",
+    "de": "fünfzehnter"
+  },
+  {
+    "id": 1069,
+    "kategorie": "Zahlen",
+    "it": "trentesimo",
+    "de": "dreißigster"
+  },
+  {
+    "id": 1070,
+    "kategorie": "Zahlen",
+    "it": "millesimo",
+    "de": "tausendster"
+  },
+  {
+    "id": 1071,
+    "kategorie": "Zahlen",
+    "it": "milionesimo",
+    "de": "millionster"
+  },
+  {
+    "id": 1072,
+    "kategorie": "Zahlen",
+    "it": "penultimo",
+    "de": "vorletzter"
+  },
+  {
+    "id": 1073,
+    "kategorie": "Zahlen",
+    "it": "triplo",
+    "de": "dreifach"
+  },
+  {
+    "id": 1074,
+    "kategorie": "Zahlen",
+    "it": "quadruplo",
+    "de": "vierfach"
+  },
+  {
+    "id": 1075,
+    "kategorie": "Zahlen",
+    "it": "quintuplo",
+    "de": "fünffach"
+  },
+  {
+    "id": 1076,
+    "kategorie": "Zahlen",
+    "it": "una decina",
+    "de": "etwa zehn"
+  },
+  {
+    "id": 1077,
+    "kategorie": "Zahlen",
+    "it": "una ventina",
+    "de": "etwa zwanzig"
+  },
+  {
+    "id": 1078,
+    "kategorie": "Zahlen",
+    "it": "un centinaio",
+    "de": "etwa hundert"
+  },
+  {
+    "id": 1079,
+    "kategorie": "Zahlen",
+    "it": "un migliaio",
+    "de": "etwa tausend"
+  },
+  {
+    "id": 1080,
+    "kategorie": "Zahlen",
+    "it": "centinaia",
+    "de": "Hunderte"
+  },
+  {
+    "id": 1081,
+    "kategorie": "Zahlen",
+    "it": "migliaia",
+    "de": "Tausende"
+  },
+  {
+    "id": 1082,
+    "kategorie": "Zahlen",
+    "it": "mezzo",
+    "de": "halb"
+  },
+  {
+    "id": 1083,
+    "kategorie": "Zahlen",
+    "it": "un quinto",
+    "de": "ein Fünftel"
+  },
+  {
+    "id": 1084,
+    "kategorie": "Zahlen",
+    "it": "un ottavo",
+    "de": "ein Achtel"
+  },
+  {
+    "id": 1085,
+    "kategorie": "Zahlen",
+    "it": "due terzi",
+    "de": "zwei Drittel"
+  },
+  {
+    "id": 1086,
+    "kategorie": "Zahlen",
+    "it": "tre quarti",
+    "de": "drei Viertel"
+  },
+  {
+    "id": 1087,
+    "kategorie": "Zahlen",
+    "it": "un decimo",
+    "de": "ein Zehntel"
+  },
+  {
+    "id": 1088,
+    "kategorie": "Zahlen",
+    "it": "per cento",
+    "de": "Prozent"
+  },
+  {
+    "id": 1089,
+    "kategorie": "Zahlen",
+    "it": "percentuale",
+    "de": "Prozentsatz"
+  },
+  {
+    "id": 1090,
+    "kategorie": "Zahlen",
+    "it": "virgola",
+    "de": "Komma"
+  },
+  {
+    "id": 1091,
+    "kategorie": "Zahlen",
+    "it": "più",
+    "de": "plus / mehr"
+  },
+  {
+    "id": 1092,
+    "kategorie": "Zahlen",
+    "it": "meno",
+    "de": "minus / weniger"
+  },
+  {
+    "id": 1093,
+    "kategorie": "Zahlen",
+    "it": "diviso",
+    "de": "geteilt durch"
+  },
+  {
+    "id": 1094,
+    "kategorie": "Zahlen",
+    "it": "uguale",
+    "de": "gleich"
+  },
+  {
+    "id": 1095,
+    "kategorie": "Zahlen",
+    "it": "somma",
+    "de": "Summe"
+  },
+  {
+    "id": 1096,
+    "kategorie": "Zahlen",
+    "it": "differenza",
+    "de": "Differenz"
+  },
+  {
+    "id": 1097,
+    "kategorie": "Zahlen",
+    "it": "prodotto",
+    "de": "Produkt"
+  },
+  {
+    "id": 1098,
+    "kategorie": "Zahlen",
+    "it": "quoziente",
+    "de": "Quotient"
+  },
+  {
+    "id": 1099,
+    "kategorie": "Zahlen",
+    "it": "pari",
+    "de": "gerade (Zahl)"
+  },
+  {
+    "id": 1100,
+    "kategorie": "Zahlen",
+    "it": "dispari",
+    "de": "ungerade (Zahl)"
+  },
+  {
+    "id": 1101,
+    "kategorie": "Zahlen",
+    "it": "cifra",
+    "de": "Ziffer"
+  },
+  {
+    "id": 1102,
+    "kategorie": "Zahlen",
+    "it": "contare",
+    "de": "zählen"
+  },
+  {
+    "id": 1103,
+    "kategorie": "Zahlen",
+    "it": "calcolare",
+    "de": "rechnen / berechnen"
+  },
+  {
+    "id": 1104,
+    "kategorie": "Zahlen",
+    "it": "addizione",
+    "de": "Addition"
+  },
+  {
+    "id": 1105,
+    "kategorie": "Zahlen",
+    "it": "sottrazione",
+    "de": "Subtraktion"
+  },
+  {
+    "id": 1106,
+    "kategorie": "Zahlen",
+    "it": "moltiplicazione",
+    "de": "Multiplikation"
+  },
+  {
+    "id": 1107,
+    "kategorie": "Zahlen",
+    "it": "divisione",
+    "de": "Division"
+  },
+  {
+    "id": 1108,
+    "kategorie": "Zahlen",
+    "it": "una volta",
+    "de": "einmal"
+  },
+  {
+    "id": 1109,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "rifare",
+    "de": "wiederholen / noch einmal machen"
+  },
+  {
+    "id": 1110,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "contraffare",
+    "de": "fälschen"
+  },
+  {
+    "id": 1111,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "stupefare",
+    "de": "verblüffen"
+  },
+  {
+    "id": 1112,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "ridare",
+    "de": "zurückgeben"
+  },
+  {
+    "id": 1113,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "ridire",
+    "de": "noch einmal sagen"
+  },
+  {
+    "id": 1114,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "contraddire",
+    "de": "widersprechen"
+  },
+  {
+    "id": 1115,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "benedire",
+    "de": "segnen"
+  },
+  {
+    "id": 1116,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "maledire",
+    "de": "verfluchen"
+  },
+  {
+    "id": 1117,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "predire",
+    "de": "vorhersagen"
+  },
+  {
+    "id": 1118,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "disdire",
+    "de": "absagen / kündigen"
+  },
+  {
+    "id": 1119,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "risalire",
+    "de": "wieder hinaufsteigen"
+  },
+  {
+    "id": 1120,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "trattenere",
+    "de": "zurückhalten"
+  },
+  {
+    "id": 1121,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "detenere",
+    "de": "innehaben / in Haft halten"
+  },
+  {
+    "id": 1122,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "intrattenere",
+    "de": "unterhalten (Gäste)"
+  },
+  {
+    "id": 1123,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "ritenere",
+    "de": "für etwas halten / meinen"
+  },
+  {
+    "id": 1124,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "sovvenire",
+    "de": "beistehen / einfallen"
+  },
+  {
+    "id": 1125,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "pervenire",
+    "de": "gelangen / eintreffen"
+  },
+  {
+    "id": 1126,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "rinvenire",
+    "de": "wiederfinden / zu sich kommen"
+  },
+  {
+    "id": 1127,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "prevalere",
+    "de": "überwiegen"
+  },
+  {
+    "id": 1128,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "equivalere",
+    "de": "gleichwertig sein"
+  },
+  {
+    "id": 1129,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "attrarre",
+    "de": "anziehen"
+  },
+  {
+    "id": 1130,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "distrarre",
+    "de": "ablenken"
+  },
+  {
+    "id": 1131,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "contrarre",
+    "de": "zusammenziehen"
+  },
+  {
+    "id": 1132,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "estrarre",
+    "de": "herausziehen"
+  },
+  {
+    "id": 1133,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "sottrarre",
+    "de": "abziehen / entziehen"
+  },
+  {
+    "id": 1134,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "astrarre",
+    "de": "abstrahieren"
+  },
+  {
+    "id": 1135,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "protrarre",
+    "de": "in die Länge ziehen"
+  },
+  {
+    "id": 1136,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "deporre",
+    "de": "niederlegen"
+  },
+  {
+    "id": 1137,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "posporre",
+    "de": "hintanstellen"
+  },
+  {
+    "id": 1138,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "anteporre",
+    "de": "voranstellen"
+  },
+  {
+    "id": 1139,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "scomporre",
+    "de": "zerlegen"
+  },
+  {
+    "id": 1140,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "ricomporre",
+    "de": "wieder zusammensetzen"
+  },
+  {
+    "id": 1141,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "presupporre",
+    "de": "voraussetzen"
+  },
+  {
+    "id": 1142,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "sovrapporre",
+    "de": "überlagern"
+  },
+  {
+    "id": 1143,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "predisporre",
+    "de": "vorbereiten / veranlagen"
+  },
+  {
+    "id": 1144,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "riporre",
+    "de": "zurücklegen / wegräumen"
+  },
+  {
+    "id": 1145,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "apporre",
+    "de": "anbringen (Unterschrift)"
+  },
+  {
+    "id": 1146,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "introdurre",
+    "de": "einführen"
+  },
+  {
+    "id": 1147,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "dedurre",
+    "de": "ableiten / absetzen"
+  },
+  {
+    "id": 1148,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "indurre",
+    "de": "verleiten"
+  },
+  {
+    "id": 1149,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "riprodurre",
+    "de": "wiedergeben / vervielfältigen"
+  },
+  {
+    "id": 1150,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "distogliere",
+    "de": "abbringen / abwenden"
+  },
+  {
+    "id": 1151,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "prosciogliere",
+    "de": "freisprechen"
+  },
+  {
+    "id": 1152,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "prescegliere",
+    "de": "auswählen (bevorzugt)"
+  },
+  {
+    "id": 1153,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "dispiacere",
+    "de": "leidtun"
+  },
+  {
+    "id": 1154,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "compiacere",
+    "de": "gefällig sein"
+  },
+  {
+    "id": 1155,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "smuovere",
+    "de": "bewegen / lockern"
+  },
+  {
+    "id": 1156,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "prendere",
+    "de": "nehmen"
+  },
+  {
+    "id": 1157,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "sorprendere",
+    "de": "überraschen"
+  },
+  {
+    "id": 1158,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "comprendere",
+    "de": "verstehen / umfassen"
+  },
+  {
+    "id": 1159,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "riprendere",
+    "de": "wieder aufnehmen"
+  },
+  {
+    "id": 1160,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "mettere",
+    "de": "setzen / hineintun"
+  },
+  {
+    "id": 1161,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "smettere",
+    "de": "aufhören"
+  },
+  {
+    "id": 1162,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "promettere",
+    "de": "versprechen"
+  },
+  {
+    "id": 1163,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "permettere",
+    "de": "erlauben"
+  },
+  {
+    "id": 1164,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "chiedere",
+    "de": "fragen / bitten"
+  },
+  {
+    "id": 1165,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "decidere",
+    "de": "entscheiden"
+  },
+  {
+    "id": 1166,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "ridere",
+    "de": "lachen"
+  },
+  {
+    "id": 1167,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "sorridere",
+    "de": "lächeln"
+  },
+  {
+    "id": 1168,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "piangere",
+    "de": "weinen"
+  },
+  {
+    "id": 1169,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "accendere",
+    "de": "anzünden / einschalten"
+  },
+  {
+    "id": 1170,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "scendere",
+    "de": "hinuntergehen / aussteigen"
+  },
+  {
+    "id": 1171,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "nascere",
+    "de": "geboren werden"
+  },
+  {
+    "id": 1172,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "vivere",
+    "de": "leben"
+  },
+  {
+    "id": 1173,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "spingere",
+    "de": "drücken / schieben"
+  },
+  {
+    "id": 1174,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "stringere",
+    "de": "drücken / festziehen"
+  },
+  {
+    "id": 1175,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "giungere",
+    "de": "gelangen"
+  },
+  {
+    "id": 1176,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "rompere",
+    "de": "zerbrechen"
+  },
+  {
+    "id": 1177,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "vincere",
+    "de": "gewinnen"
+  },
+  {
+    "id": 1178,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "perdere",
+    "de": "verlieren"
+  },
+  {
+    "id": 1179,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "correggere",
+    "de": "korrigieren"
+  },
+  {
+    "id": 1180,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "proteggere",
+    "de": "schützen"
+  },
+  {
+    "id": 1181,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "distruggere",
+    "de": "zerstören"
+  },
+  {
+    "id": 1182,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "assumere",
+    "de": "einstellen / annehmen"
+  },
+  {
+    "id": 1183,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "discutere",
+    "de": "diskutieren"
+  },
+  {
+    "id": 1184,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "dirigere",
+    "de": "leiten / dirigieren"
+  },
+  {
+    "id": 1185,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "mordere",
+    "de": "beißen"
+  },
+  {
+    "id": 1186,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "nascondere",
+    "de": "verstecken"
+  },
+  {
+    "id": 1187,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "offrire",
+    "de": "anbieten"
+  },
+  {
+    "id": 1188,
+    "kategorie": "Unregelmäßige Verben",
+    "it": "soffrire",
+    "de": "leiden"
+  },
+  {
+    "id": 1189,
+    "kategorie": "Verben",
+    "it": "amare",
+    "de": "lieben"
+  },
+  {
+    "id": 1190,
+    "kategorie": "Verben",
+    "it": "adorare",
+    "de": "sehr mögen / verehren"
+  },
+  {
+    "id": 1191,
+    "kategorie": "Verben",
+    "it": "odiare",
+    "de": "hassen"
+  },
+  {
+    "id": 1192,
+    "kategorie": "Verben",
+    "it": "sperare",
+    "de": "hoffen"
+  },
+  {
+    "id": 1193,
+    "kategorie": "Verben",
+    "it": "temere",
+    "de": "fürchten"
+  },
+  {
+    "id": 1194,
+    "kategorie": "Verben",
+    "it": "desiderare",
+    "de": "wünschen"
+  },
+  {
+    "id": 1195,
+    "kategorie": "Verben",
+    "it": "preferire",
+    "de": "bevorzugen"
+  },
+  {
+    "id": 1196,
+    "kategorie": "Verben",
+    "it": "finire",
+    "de": "beenden"
+  },
+  {
+    "id": 1197,
+    "kategorie": "Verben",
+    "it": "cominciare",
+    "de": "anfangen"
+  },
+  {
+    "id": 1198,
+    "kategorie": "Verben",
+    "it": "iniziare",
+    "de": "beginnen"
+  },
+  {
+    "id": 1199,
+    "kategorie": "Verben",
+    "it": "usare",
+    "de": "benutzen"
+  },
+  {
+    "id": 1200,
+    "kategorie": "Verben",
+    "it": "portare",
+    "de": "bringen / tragen"
+  },
+  {
+    "id": 1201,
+    "kategorie": "Verben",
+    "it": "mandare",
+    "de": "schicken"
+  },
+  {
+    "id": 1202,
+    "kategorie": "Verben",
+    "it": "inviare",
+    "de": "senden"
+  },
+  {
+    "id": 1203,
+    "kategorie": "Verben",
+    "it": "ricevere",
+    "de": "erhalten / empfangen"
+  },
+  {
+    "id": 1204,
+    "kategorie": "Verben",
+    "it": "prestare",
+    "de": "leihen"
+  },
+  {
+    "id": 1205,
+    "kategorie": "Verben",
+    "it": "pagare",
+    "de": "bezahlen"
+  },
+  {
+    "id": 1206,
+    "kategorie": "Verben",
+    "it": "costare",
+    "de": "kosten"
+  },
+  {
+    "id": 1207,
+    "kategorie": "Verben",
+    "it": "risparmiare",
+    "de": "sparen"
+  },
+  {
+    "id": 1208,
+    "kategorie": "Verben",
+    "it": "guadagnare",
+    "de": "verdienen"
+  },
+  {
+    "id": 1209,
+    "kategorie": "Verben",
+    "it": "ordinare",
+    "de": "bestellen / ordnen"
+  },
+  {
+    "id": 1210,
+    "kategorie": "Verben",
+    "it": "prenotare",
+    "de": "buchen / reservieren"
+  },
+  {
+    "id": 1211,
+    "kategorie": "Verben",
+    "it": "cancellare",
+    "de": "stornieren / löschen"
+  },
+  {
+    "id": 1212,
+    "kategorie": "Verben",
+    "it": "confermare",
+    "de": "bestätigen"
+  },
+  {
+    "id": 1213,
+    "kategorie": "Verben",
+    "it": "invitare",
+    "de": "einladen"
+  },
+  {
+    "id": 1214,
+    "kategorie": "Verben",
+    "it": "visitare",
+    "de": "besichtigen / besuchen"
+  },
+  {
+    "id": 1215,
+    "kategorie": "Verben",
+    "it": "salutare",
+    "de": "grüßen"
+  },
+  {
+    "id": 1216,
+    "kategorie": "Verben",
+    "it": "abbracciare",
+    "de": "umarmen"
+  },
+  {
+    "id": 1217,
+    "kategorie": "Verben",
+    "it": "baciare",
+    "de": "küssen"
+  },
+  {
+    "id": 1218,
+    "kategorie": "Verben",
+    "it": "litigare",
+    "de": "streiten"
+  },
+  {
+    "id": 1219,
+    "kategorie": "Verben",
+    "it": "perdonare",
+    "de": "verzeihen"
+  },
+  {
+    "id": 1220,
+    "kategorie": "Verben",
+    "it": "ringraziare",
+    "de": "danken"
+  },
+  {
+    "id": 1221,
+    "kategorie": "Verben",
+    "it": "consigliare",
+    "de": "empfehlen / raten"
+  },
+  {
+    "id": 1222,
+    "kategorie": "Verben",
+    "it": "vietare",
+    "de": "verbieten"
+  },
+  {
+    "id": 1223,
+    "kategorie": "Verben",
+    "it": "obbedire",
+    "de": "gehorchen"
+  },
+  {
+    "id": 1224,
+    "kategorie": "Verben",
+    "it": "sembrare",
+    "de": "scheinen"
+  },
+  {
+    "id": 1225,
+    "kategorie": "Verben",
+    "it": "diventare",
+    "de": "werden"
+  },
+  {
+    "id": 1226,
+    "kategorie": "Verben",
+    "it": "cambiare",
+    "de": "ändern / wechseln"
+  },
+  {
+    "id": 1227,
+    "kategorie": "Verben",
+    "it": "aumentare",
+    "de": "erhöhen / zunehmen"
+  },
+  {
+    "id": 1228,
+    "kategorie": "Verben",
+    "it": "diminuire",
+    "de": "verringern / abnehmen"
+  },
+  {
+    "id": 1229,
+    "kategorie": "Verben",
+    "it": "migliorare",
+    "de": "verbessern"
+  },
+  {
+    "id": 1230,
+    "kategorie": "Verben",
+    "it": "peggiorare",
+    "de": "verschlechtern"
+  },
+  {
+    "id": 1231,
+    "kategorie": "Verben",
+    "it": "funzionare",
+    "de": "funktionieren"
+  },
+  {
+    "id": 1232,
+    "kategorie": "Verben",
+    "it": "riparare",
+    "de": "reparieren"
+  },
+  {
+    "id": 1233,
+    "kategorie": "Verben",
+    "it": "costruire",
+    "de": "bauen"
+  },
+  {
+    "id": 1234,
+    "kategorie": "Verben",
+    "it": "controllare",
+    "de": "überprüfen"
+  },
+  {
+    "id": 1235,
+    "kategorie": "Verben",
+    "it": "misurare",
+    "de": "messen"
+  },
+  {
+    "id": 1236,
+    "kategorie": "Verben",
+    "it": "pesare",
+    "de": "wiegen"
+  },
+  {
+    "id": 1237,
+    "kategorie": "Verben",
+    "it": "tirare",
+    "de": "ziehen"
+  },
+  {
+    "id": 1238,
+    "kategorie": "Verben",
+    "it": "sollevare",
+    "de": "heben"
+  },
+  {
+    "id": 1239,
+    "kategorie": "Verben",
+    "it": "appoggiare",
+    "de": "anlehnen / unterstützen"
+  },
+  {
+    "id": 1240,
+    "kategorie": "Verben",
+    "it": "buttare",
+    "de": "wegwerfen"
+  },
+  {
+    "id": 1241,
+    "kategorie": "Verben",
+    "it": "gettare",
+    "de": "werfen"
+  },
+  {
+    "id": 1242,
+    "kategorie": "Verben",
+    "it": "lanciare",
+    "de": "schleudern"
+  },
+  {
+    "id": 1243,
+    "kategorie": "Verben",
+    "it": "saltare",
+    "de": "springen"
+  },
+  {
+    "id": 1244,
+    "kategorie": "Verben",
+    "it": "cadere",
+    "de": "fallen"
+  },
+  {
+    "id": 1245,
+    "kategorie": "Verben",
+    "it": "riposare",
+    "de": "ausruhen"
+  },
+  {
+    "id": 1246,
+    "kategorie": "Verben",
+    "it": "sognare",
+    "de": "träumen"
+  },
+  {
+    "id": 1247,
+    "kategorie": "Verben",
+    "it": "respirare",
+    "de": "atmen"
+  },
+  {
+    "id": 1248,
+    "kategorie": "Verben",
+    "it": "fumare",
+    "de": "rauchen"
+  },
+  {
+    "id": 1249,
+    "kategorie": "Verben",
+    "it": "guarire",
+    "de": "heilen / genesen"
+  },
+  {
+    "id": 1250,
+    "kategorie": "Verben",
+    "it": "ammalarsi",
+    "de": "krank werden"
+  },
+  {
+    "id": 1251,
+    "kategorie": "Verben",
+    "it": "curare",
+    "de": "pflegen / behandeln"
+  },
+  {
+    "id": 1252,
+    "kategorie": "Verben",
+    "it": "pettinarsi",
+    "de": "sich kämmen"
+  },
+  {
+    "id": 1253,
+    "kategorie": "Verben",
+    "it": "lavarsi",
+    "de": "sich waschen"
+  },
+  {
+    "id": 1254,
+    "kategorie": "Verben",
+    "it": "asciugare",
+    "de": "trocknen / abtrocknen"
+  },
+  {
+    "id": 1255,
+    "kategorie": "Verben",
+    "it": "stirare",
+    "de": "bügeln"
+  },
+  {
+    "id": 1256,
+    "kategorie": "Verben",
+    "it": "cucire",
+    "de": "nähen"
+  },
+  {
+    "id": 1257,
+    "kategorie": "Verben",
+    "it": "spazzare",
+    "de": "kehren / fegen"
+  },
+  {
+    "id": 1258,
+    "kategorie": "Verben",
+    "it": "innaffiare",
+    "de": "gießen (Pflanzen)"
+  },
+  {
+    "id": 1259,
+    "kategorie": "Verben",
+    "it": "piantare",
+    "de": "pflanzen"
+  },
+  {
+    "id": 1260,
+    "kategorie": "Verben",
+    "it": "raccontare",
+    "de": "erzählen"
+  },
+  {
+    "id": 1261,
+    "kategorie": "Verben",
+    "it": "gridare",
+    "de": "schreien"
+  },
+  {
+    "id": 1262,
+    "kategorie": "Verben",
+    "it": "chiacchierare",
+    "de": "plaudern"
+  },
+  {
+    "id": 1263,
+    "kategorie": "Verben",
+    "it": "mentire",
+    "de": "lügen"
+  },
+  {
+    "id": 1264,
+    "kategorie": "Verben",
+    "it": "giurare",
+    "de": "schwören"
+  },
+  {
+    "id": 1265,
+    "kategorie": "Verben",
+    "it": "disegnare",
+    "de": "zeichnen"
+  },
+  {
+    "id": 1266,
+    "kategorie": "Verben",
+    "it": "fotografare",
+    "de": "fotografieren"
+  },
+  {
+    "id": 1267,
+    "kategorie": "Verben",
+    "it": "parcheggiare",
+    "de": "parken"
+  },
+  {
+    "id": 1268,
+    "kategorie": "Verben",
+    "it": "frenare",
+    "de": "bremsen"
+  },
+  {
+    "id": 1269,
+    "kategorie": "Küche und Kochen",
+    "it": "cucina",
+    "de": "Küche"
+  },
+  {
+    "id": 1270,
+    "kategorie": "Küche und Kochen",
+    "it": "fornello",
+    "de": "Herdplatte / Kocher"
+  },
+  {
+    "id": 1271,
+    "kategorie": "Küche und Kochen",
+    "it": "forno",
+    "de": "Backofen"
+  },
+  {
+    "id": 1272,
+    "kategorie": "Küche und Kochen",
+    "it": "forno a microonde",
+    "de": "Mikrowelle"
+  },
+  {
+    "id": 1273,
+    "kategorie": "Küche und Kochen",
+    "it": "frigorifero",
+    "de": "Kühlschrank"
+  },
+  {
+    "id": 1274,
+    "kategorie": "Küche und Kochen",
+    "it": "congelatore",
+    "de": "Gefrierschrank"
+  },
+  {
+    "id": 1275,
+    "kategorie": "Küche und Kochen",
+    "it": "lavastoviglie",
+    "de": "Spülmaschine"
+  },
+  {
+    "id": 1276,
+    "kategorie": "Küche und Kochen",
+    "it": "lavello",
+    "de": "Spülbecken"
+  },
+  {
+    "id": 1277,
+    "kategorie": "Küche und Kochen",
+    "it": "rubinetto",
+    "de": "Wasserhahn"
+  },
+  {
+    "id": 1278,
+    "kategorie": "Küche und Kochen",
+    "it": "cappa",
+    "de": "Dunstabzugshaube"
+  },
+  {
+    "id": 1279,
+    "kategorie": "Küche und Kochen",
+    "it": "piano di lavoro",
+    "de": "Arbeitsplatte"
+  },
+  {
+    "id": 1280,
+    "kategorie": "Küche und Kochen",
+    "it": "piano cottura",
+    "de": "Kochfeld"
+  },
+  {
+    "id": 1281,
+    "kategorie": "Küche und Kochen",
+    "it": "dispensa",
+    "de": "Vorratskammer"
+  },
+  {
+    "id": 1282,
+    "kategorie": "Küche und Kochen",
+    "it": "credenza",
+    "de": "Küchenschrank / Anrichte"
+  },
+  {
+    "id": 1283,
+    "kategorie": "Küche und Kochen",
+    "it": "pentola",
+    "de": "Kochtopf"
+  },
+  {
+    "id": 1284,
+    "kategorie": "Küche und Kochen",
+    "it": "padella",
+    "de": "Pfanne"
+  },
+  {
+    "id": 1285,
+    "kategorie": "Küche und Kochen",
+    "it": "casseruola",
+    "de": "Stieltopf / Kasserolle"
+  },
+  {
+    "id": 1286,
+    "kategorie": "Küche und Kochen",
+    "it": "tegame",
+    "de": "flacher Schmortopf"
+  },
+  {
+    "id": 1287,
+    "kategorie": "Küche und Kochen",
+    "it": "teglia",
+    "de": "Backblech"
+  },
+  {
+    "id": 1288,
+    "kategorie": "Küche und Kochen",
+    "it": "coperchio",
+    "de": "Deckel"
+  },
+  {
+    "id": 1289,
+    "kategorie": "Küche und Kochen",
+    "it": "manico",
+    "de": "Griff / Stiel"
+  },
+  {
+    "id": 1290,
+    "kategorie": "Küche und Kochen",
+    "it": "mestolo",
+    "de": "Schöpfkelle"
+  },
+  {
+    "id": 1291,
+    "kategorie": "Küche und Kochen",
+    "it": "schiumarola",
+    "de": "Schaumlöffel"
+  },
+  {
+    "id": 1292,
+    "kategorie": "Küche und Kochen",
+    "it": "cucchiaio",
+    "de": "Esslöffel"
+  },
+  {
+    "id": 1293,
+    "kategorie": "Küche und Kochen",
+    "it": "cucchiaino",
+    "de": "Teelöffel"
+  },
+  {
+    "id": 1294,
+    "kategorie": "Küche und Kochen",
+    "it": "forchetta",
+    "de": "Gabel"
+  },
+  {
+    "id": 1295,
+    "kategorie": "Küche und Kochen",
+    "it": "coltello",
+    "de": "Messer"
+  },
+  {
+    "id": 1296,
+    "kategorie": "Küche und Kochen",
+    "it": "tagliere",
+    "de": "Schneidebrett"
+  },
+  {
+    "id": 1297,
+    "kategorie": "Küche und Kochen",
+    "it": "piatto",
+    "de": "Teller / Gericht"
+  },
+  {
+    "id": 1298,
+    "kategorie": "Küche und Kochen",
+    "it": "piatto fondo",
+    "de": "Suppenteller"
+  },
+  {
+    "id": 1299,
+    "kategorie": "Küche und Kochen",
+    "it": "ciotola",
+    "de": "Schüssel"
+  },
+  {
+    "id": 1300,
+    "kategorie": "Küche und Kochen",
+    "it": "scodella",
+    "de": "Napf / tiefe Schale"
+  },
+  {
+    "id": 1301,
+    "kategorie": "Küche und Kochen",
+    "it": "tazza",
+    "de": "Tasse"
+  },
+  {
+    "id": 1302,
+    "kategorie": "Küche und Kochen",
+    "it": "tazzina",
+    "de": "Espressotasse"
+  },
+  {
+    "id": 1303,
+    "kategorie": "Küche und Kochen",
+    "it": "bicchiere",
+    "de": "Trinkglas"
+  },
+  {
+    "id": 1304,
+    "kategorie": "Küche und Kochen",
+    "it": "calice",
+    "de": "Stielglas / Weinglas"
+  },
+  {
+    "id": 1305,
+    "kategorie": "Küche und Kochen",
+    "it": "caraffa",
+    "de": "Karaffe"
+  },
+  {
+    "id": 1306,
+    "kategorie": "Küche und Kochen",
+    "it": "brocca",
+    "de": "Krug"
+  },
+  {
+    "id": 1307,
+    "kategorie": "Küche und Kochen",
+    "it": "vassoio",
+    "de": "Tablett"
+  },
+  {
+    "id": 1308,
+    "kategorie": "Küche und Kochen",
+    "it": "tovaglia",
+    "de": "Tischdecke"
+  },
+  {
+    "id": 1309,
+    "kategorie": "Küche und Kochen",
+    "it": "tovagliolo",
+    "de": "Serviette"
+  },
+  {
+    "id": 1310,
+    "kategorie": "Küche und Kochen",
+    "it": "posate",
+    "de": "Besteck"
+  },
+  {
+    "id": 1311,
+    "kategorie": "Küche und Kochen",
+    "it": "stoviglie",
+    "de": "Geschirr"
+  },
+  {
+    "id": 1312,
+    "kategorie": "Küche und Kochen",
+    "it": "scolapasta",
+    "de": "Nudelsieb"
+  },
+  {
+    "id": 1313,
+    "kategorie": "Küche und Kochen",
+    "it": "colino",
+    "de": "kleines Sieb"
+  },
+  {
+    "id": 1314,
+    "kategorie": "Küche und Kochen",
+    "it": "grattugia",
+    "de": "Reibe"
+  },
+  {
+    "id": 1315,
+    "kategorie": "Küche und Kochen",
+    "it": "frusta",
+    "de": "Schneebesen"
+  },
+  {
+    "id": 1316,
+    "kategorie": "Küche und Kochen",
+    "it": "sbattitore",
+    "de": "Handmixer"
+  },
+  {
+    "id": 1317,
+    "kategorie": "Küche und Kochen",
+    "it": "frullatore",
+    "de": "Standmixer"
+  },
+  {
+    "id": 1318,
+    "kategorie": "Küche und Kochen",
+    "it": "tritacarne",
+    "de": "Fleischwolf"
+  },
+  {
+    "id": 1319,
+    "kategorie": "Küche und Kochen",
+    "it": "spremiagrumi",
+    "de": "Zitruspresse"
+  },
+  {
+    "id": 1320,
+    "kategorie": "Küche und Kochen",
+    "it": "apriscatole",
+    "de": "Dosenöffner"
+  },
+  {
+    "id": 1321,
+    "kategorie": "Küche und Kochen",
+    "it": "apribottiglie",
+    "de": "Flaschenöffner"
+  },
+  {
+    "id": 1322,
+    "kategorie": "Küche und Kochen",
+    "it": "cavatappi",
+    "de": "Korkenzieher"
+  },
+  {
+    "id": 1323,
+    "kategorie": "Küche und Kochen",
+    "it": "pelapatate",
+    "de": "Sparschäler"
+  },
+  {
+    "id": 1324,
+    "kategorie": "Küche und Kochen",
+    "it": "mattarello",
+    "de": "Nudelholz"
+  },
+  {
+    "id": 1325,
+    "kategorie": "Küche und Kochen",
+    "it": "spianatoia",
+    "de": "Backbrett"
+  },
+  {
+    "id": 1326,
+    "kategorie": "Küche und Kochen",
+    "it": "bilancia",
+    "de": "Waage"
+  },
+  {
+    "id": 1327,
+    "kategorie": "Küche und Kochen",
+    "it": "misurino",
+    "de": "Messbecher"
+  },
+  {
+    "id": 1328,
+    "kategorie": "Küche und Kochen",
+    "it": "caffettiera",
+    "de": "Kaffeekanne"
+  },
+  {
+    "id": 1329,
+    "kategorie": "Küche und Kochen",
+    "it": "moka",
+    "de": "Espressokocher"
+  },
+  {
+    "id": 1330,
+    "kategorie": "Küche und Kochen",
+    "it": "bollitore",
+    "de": "Wasserkocher"
+  },
+  {
+    "id": 1331,
+    "kategorie": "Küche und Kochen",
+    "it": "tostapane",
+    "de": "Toaster"
+  },
+  {
+    "id": 1332,
+    "kategorie": "Küche und Kochen",
+    "it": "friggitrice",
+    "de": "Fritteuse"
+  },
+  {
+    "id": 1333,
+    "kategorie": "Küche und Kochen",
+    "it": "pentola a pressione",
+    "de": "Schnellkochtopf"
+  },
+  {
+    "id": 1334,
+    "kategorie": "Küche und Kochen",
+    "it": "stampo",
+    "de": "Backform"
+  },
+  {
+    "id": 1335,
+    "kategorie": "Küche und Kochen",
+    "it": "tortiera",
+    "de": "Kuchenform"
+  },
+  {
+    "id": 1336,
+    "kategorie": "Küche und Kochen",
+    "it": "pirofila",
+    "de": "Auflaufform"
+  },
+  {
+    "id": 1337,
+    "kategorie": "Küche und Kochen",
+    "it": "insalatiera",
+    "de": "Salatschüssel"
+  },
+  {
+    "id": 1338,
+    "kategorie": "Küche und Kochen",
+    "it": "zuccheriera",
+    "de": "Zuckerdose"
+  },
+  {
+    "id": 1339,
+    "kategorie": "Küche und Kochen",
+    "it": "saliera",
+    "de": "Salzstreuer"
+  },
+  {
+    "id": 1340,
+    "kategorie": "Küche und Kochen",
+    "it": "spugna",
+    "de": "Schwamm"
+  },
+  {
+    "id": 1341,
+    "kategorie": "Küche und Kochen",
+    "it": "strofinaccio",
+    "de": "Geschirrtuch"
+  },
+  {
+    "id": 1342,
+    "kategorie": "Küche und Kochen",
+    "it": "grembiule",
+    "de": "Schürze"
+  },
+  {
+    "id": 1343,
+    "kategorie": "Küche und Kochen",
+    "it": "presina",
+    "de": "Topflappen"
+  },
+  {
+    "id": 1344,
+    "kategorie": "Küche und Kochen",
+    "it": "guanto da forno",
+    "de": "Ofenhandschuh"
+  },
+  {
+    "id": 1345,
+    "kategorie": "Küche und Kochen",
+    "it": "pattumiera",
+    "de": "Mülleimer"
+  },
+  {
+    "id": 1346,
+    "kategorie": "Küche und Kochen",
+    "it": "detersivo",
+    "de": "Spülmittel / Reinigungsmittel"
+  },
+  {
+    "id": 1347,
+    "kategorie": "Küche und Kochen",
+    "it": "carta da forno",
+    "de": "Backpapier"
+  },
+  {
+    "id": 1348,
+    "kategorie": "Küche und Kochen",
+    "it": "pellicola",
+    "de": "Frischhaltefolie"
+  },
+  {
+    "id": 1349,
+    "kategorie": "Küche und Kochen",
+    "it": "carta stagnola",
+    "de": "Alufolie"
+  },
+  {
+    "id": 1350,
+    "kategorie": "Küche und Kochen",
+    "it": "ricetta",
+    "de": "Rezept"
+  },
+  {
+    "id": 1351,
+    "kategorie": "Küche und Kochen",
+    "it": "ingrediente",
+    "de": "Zutat"
+  },
+  {
+    "id": 1352,
+    "kategorie": "Küche und Kochen",
+    "it": "pietanza",
+    "de": "Speise / Gericht"
+  },
+  {
+    "id": 1353,
+    "kategorie": "Küche und Kochen",
+    "it": "portata",
+    "de": "Gang (im Menü)"
+  },
+  {
+    "id": 1354,
+    "kategorie": "Küche und Kochen",
+    "it": "sapore",
+    "de": "Geschmack"
+  },
+  {
+    "id": 1355,
+    "kategorie": "Küche und Kochen",
+    "it": "spezia",
+    "de": "Gewürz"
+  },
+  {
+    "id": 1356,
+    "kategorie": "Küche und Kochen",
+    "it": "erbe aromatiche",
+    "de": "Küchenkräuter"
+  },
+  {
+    "id": 1357,
+    "kategorie": "Küche und Kochen",
+    "it": "prezzemolo",
+    "de": "Petersilie"
+  },
+  {
+    "id": 1358,
+    "kategorie": "Küche und Kochen",
+    "it": "basilico",
+    "de": "Basilikum"
+  },
+  {
+    "id": 1359,
+    "kategorie": "Küche und Kochen",
+    "it": "rosmarino",
+    "de": "Rosmarin"
+  },
+  {
+    "id": 1360,
+    "kategorie": "Küche und Kochen",
+    "it": "salvia",
+    "de": "Salbei"
+  },
+  {
+    "id": 1361,
+    "kategorie": "Küche und Kochen",
+    "it": "origano",
+    "de": "Oregano"
+  },
+  {
+    "id": 1362,
+    "kategorie": "Küche und Kochen",
+    "it": "timo",
+    "de": "Thymian"
+  },
+  {
+    "id": 1363,
+    "kategorie": "Küche und Kochen",
+    "it": "alloro",
+    "de": "Lorbeer"
+  },
+  {
+    "id": 1364,
+    "kategorie": "Küche und Kochen",
+    "it": "cannella",
+    "de": "Zimt"
+  },
+  {
+    "id": 1365,
+    "kategorie": "Küche und Kochen",
+    "it": "noce moscata",
+    "de": "Muskatnuss"
+  },
+  {
+    "id": 1366,
+    "kategorie": "Küche und Kochen",
+    "it": "peperoncino",
+    "de": "Chili"
+  },
+  {
+    "id": 1367,
+    "kategorie": "Küche und Kochen",
+    "it": "zafferano",
+    "de": "Safran"
+  },
+  {
+    "id": 1368,
+    "kategorie": "Küche und Kochen",
+    "it": "senape",
+    "de": "Senf"
+  },
+  {
+    "id": 1369,
+    "kategorie": "Küche und Kochen",
+    "it": "brodo",
+    "de": "Brühe"
+  },
+  {
+    "id": 1370,
+    "kategorie": "Küche und Kochen",
+    "it": "sugo",
+    "de": "Soße (für Pasta)"
+  },
+  {
+    "id": 1371,
+    "kategorie": "Küche und Kochen",
+    "it": "salsa",
+    "de": "Tunke / Dip"
+  },
+  {
+    "id": 1372,
+    "kategorie": "Küche und Kochen",
+    "it": "ragù",
+    "de": "Fleischsoße"
+  },
+  {
+    "id": 1373,
+    "kategorie": "Küche und Kochen",
+    "it": "pesto",
+    "de": "Pesto"
+  },
+  {
+    "id": 1374,
+    "kategorie": "Küche und Kochen",
+    "it": "pangrattato",
+    "de": "Paniermehl"
+  },
+  {
+    "id": 1375,
+    "kategorie": "Küche und Kochen",
+    "it": "amido",
+    "de": "Speisestärke"
+  },
+  {
+    "id": 1376,
+    "kategorie": "Küche und Kochen",
+    "it": "strutto",
+    "de": "Schweineschmalz"
+  },
+  {
+    "id": 1377,
+    "kategorie": "Küche und Kochen",
+    "it": "piastra",
+    "de": "Grillplatte"
+  },
+  {
+    "id": 1378,
+    "kategorie": "Küche und Kochen",
+    "it": "griglia",
+    "de": "Grillrost"
+  },
+  {
+    "id": 1379,
+    "kategorie": "Küche und Kochen",
+    "it": "spiedo",
+    "de": "Spieß"
+  },
+  {
+    "id": 1380,
+    "kategorie": "Küche und Kochen",
+    "it": "fiamma",
+    "de": "Flamme"
+  },
+  {
+    "id": 1381,
+    "kategorie": "Küche und Kochen",
+    "it": "cuocere",
+    "de": "garen / kochen"
+  },
+  {
+    "id": 1382,
+    "kategorie": "Küche und Kochen",
+    "it": "cucinare",
+    "de": "kochen (Essen zubereiten)"
+  },
+  {
+    "id": 1383,
+    "kategorie": "Küche und Kochen",
+    "it": "friggere",
+    "de": "frittieren / in der Pfanne braten"
+  },
+  {
+    "id": 1384,
+    "kategorie": "Küche und Kochen",
+    "it": "fritto",
+    "de": "frittiert"
+  },
+  {
+    "id": 1385,
+    "kategorie": "Küche und Kochen",
+    "it": "frittura",
+    "de": "Frittiertes"
+  },
+  {
+    "id": 1386,
+    "kategorie": "Küche und Kochen",
+    "it": "frittella",
+    "de": "Krapfen / Küchlein"
+  },
+  {
+    "id": 1387,
+    "kategorie": "Küche und Kochen",
+    "it": "bollire",
+    "de": "kochen (Wasser) / sieden"
+  },
+  {
+    "id": 1388,
+    "kategorie": "Küche und Kochen",
+    "it": "bollito",
+    "de": "gekocht (in Wasser)"
+  },
+  {
+    "id": 1389,
+    "kategorie": "Küche und Kochen",
+    "it": "bollitura",
+    "de": "das Sieden"
+  },
+  {
+    "id": 1390,
+    "kategorie": "Küche und Kochen",
+    "it": "bollente",
+    "de": "kochend heiß"
+  },
+  {
+    "id": 1391,
+    "kategorie": "Küche und Kochen",
+    "it": "cotto",
+    "de": "gegart / gekocht"
+  },
+  {
+    "id": 1392,
+    "kategorie": "Küche und Kochen",
+    "it": "cottura",
+    "de": "Garzeit / das Garen"
+  },
+  {
+    "id": 1393,
+    "kategorie": "Küche und Kochen",
+    "it": "crudo",
+    "de": "roh"
+  },
+  {
+    "id": 1394,
+    "kategorie": "Küche und Kochen",
+    "it": "cuoco",
+    "de": "Koch"
+  },
+  {
+    "id": 1395,
+    "kategorie": "Küche und Kochen",
+    "it": "cuoca",
+    "de": "Köchin"
+  },
+  {
+    "id": 1396,
+    "kategorie": "Küche und Kochen",
+    "it": "arrostire",
+    "de": "braten / rösten"
+  },
+  {
+    "id": 1397,
+    "kategorie": "Küche und Kochen",
+    "it": "arrostito",
+    "de": "gebraten / geröstet"
+  },
+  {
+    "id": 1398,
+    "kategorie": "Küche und Kochen",
+    "it": "grigliare",
+    "de": "grillen"
+  },
+  {
+    "id": 1399,
+    "kategorie": "Küche und Kochen",
+    "it": "grigliata",
+    "de": "Grillfest / Grillplatte"
+  },
+  {
+    "id": 1400,
+    "kategorie": "Küche und Kochen",
+    "it": "grigliato",
+    "de": "gegrillt"
+  },
+  {
+    "id": 1401,
+    "kategorie": "Küche und Kochen",
+    "it": "infornare",
+    "de": "in den Ofen schieben"
+  },
+  {
+    "id": 1402,
+    "kategorie": "Küche und Kochen",
+    "it": "sfornare",
+    "de": "aus dem Ofen holen"
+  },
+  {
+    "id": 1403,
+    "kategorie": "Küche und Kochen",
+    "it": "infornata",
+    "de": "Ofenladung"
+  },
+  {
+    "id": 1404,
+    "kategorie": "Küche und Kochen",
+    "it": "impastare",
+    "de": "kneten"
+  },
+  {
+    "id": 1405,
+    "kategorie": "Küche und Kochen",
+    "it": "impasto",
+    "de": "Teig"
+  },
+  {
+    "id": 1406,
+    "kategorie": "Küche und Kochen",
+    "it": "impastatrice",
+    "de": "Knetmaschine"
+  },
+  {
+    "id": 1407,
+    "kategorie": "Küche und Kochen",
+    "it": "mescolare",
+    "de": "umrühren / mischen"
+  },
+  {
+    "id": 1408,
+    "kategorie": "Küche und Kochen",
+    "it": "mescolata",
+    "de": "das Umrühren"
+  },
+  {
+    "id": 1409,
+    "kategorie": "Küche und Kochen",
+    "it": "tagliare",
+    "de": "schneiden"
+  },
+  {
+    "id": 1410,
+    "kategorie": "Küche und Kochen",
+    "it": "taglio",
+    "de": "Schnitt / Zuschnitt"
+  },
+  {
+    "id": 1411,
+    "kategorie": "Küche und Kochen",
+    "it": "affettare",
+    "de": "in Scheiben schneiden"
+  },
+  {
+    "id": 1412,
+    "kategorie": "Küche und Kochen",
+    "it": "fetta",
+    "de": "Scheibe"
+  },
+  {
+    "id": 1413,
+    "kategorie": "Küche und Kochen",
+    "it": "affettato",
+    "de": "Aufschnitt"
+  },
+  {
+    "id": 1414,
+    "kategorie": "Küche und Kochen",
+    "it": "affettatrice",
+    "de": "Aufschnittmaschine"
+  },
+  {
+    "id": 1415,
+    "kategorie": "Küche und Kochen",
+    "it": "tritare",
+    "de": "hacken"
+  },
+  {
+    "id": 1416,
+    "kategorie": "Küche und Kochen",
+    "it": "trito",
+    "de": "Gehacktes (Kräuter)"
+  },
+  {
+    "id": 1417,
+    "kategorie": "Küche und Kochen",
+    "it": "tritato",
+    "de": "gehackt"
+  },
+  {
+    "id": 1418,
+    "kategorie": "Küche und Kochen",
+    "it": "grattugiare",
+    "de": "reiben (Käse)"
+  },
+  {
+    "id": 1419,
+    "kategorie": "Küche und Kochen",
+    "it": "grattugiato",
+    "de": "gerieben"
+  },
+  {
+    "id": 1420,
+    "kategorie": "Küche und Kochen",
+    "it": "condire",
+    "de": "würzen / anmachen"
+  },
+  {
+    "id": 1421,
+    "kategorie": "Küche und Kochen",
+    "it": "condimento",
+    "de": "Würze / Dressing"
+  },
+  {
+    "id": 1422,
+    "kategorie": "Küche und Kochen",
+    "it": "condito",
+    "de": "angemacht / gewürzt"
+  },
+  {
+    "id": 1423,
+    "kategorie": "Küche und Kochen",
+    "it": "salare",
+    "de": "salzen"
+  },
+  {
+    "id": 1424,
+    "kategorie": "Küche und Kochen",
+    "it": "salato",
+    "de": "salzig / gesalzen"
+  },
+  {
+    "id": 1425,
+    "kategorie": "Küche und Kochen",
+    "it": "pepare",
+    "de": "pfeffern"
+  },
+  {
+    "id": 1426,
+    "kategorie": "Küche und Kochen",
+    "it": "pepato",
+    "de": "gepfeffert"
+  },
+  {
+    "id": 1427,
+    "kategorie": "Küche und Kochen",
+    "it": "lessare",
+    "de": "in Wasser gar kochen"
+  },
+  {
+    "id": 1428,
+    "kategorie": "Küche und Kochen",
+    "it": "lesso",
+    "de": "Siedfleisch"
+  },
+  {
+    "id": 1429,
+    "kategorie": "Küche und Kochen",
+    "it": "stufare",
+    "de": "schmoren (mit wenig Flüssigkeit)"
+  },
+  {
+    "id": 1430,
+    "kategorie": "Küche und Kochen",
+    "it": "stufato",
+    "de": "Eintopf / Schmorgericht"
+  },
+  {
+    "id": 1431,
+    "kategorie": "Küche und Kochen",
+    "it": "brasare",
+    "de": "schmoren (großes Stück)"
+  },
+  {
+    "id": 1432,
+    "kategorie": "Küche und Kochen",
+    "it": "brasato",
+    "de": "Schmorbraten"
+  },
+  {
+    "id": 1433,
+    "kategorie": "Küche und Kochen",
+    "it": "soffriggere",
+    "de": "andünsten"
+  },
+  {
+    "id": 1434,
+    "kategorie": "Küche und Kochen",
+    "it": "soffritto",
+    "de": "angedünstetes Gemüse"
+  },
+  {
+    "id": 1435,
+    "kategorie": "Küche und Kochen",
+    "it": "rosolare",
+    "de": "anbräunen"
+  },
+  {
+    "id": 1436,
+    "kategorie": "Küche und Kochen",
+    "it": "rosolato",
+    "de": "angebräunt"
+  },
+  {
+    "id": 1437,
+    "kategorie": "Küche und Kochen",
+    "it": "impanare",
+    "de": "panieren"
+  },
+  {
+    "id": 1438,
+    "kategorie": "Küche und Kochen",
+    "it": "impanato",
+    "de": "paniert"
+  },
+  {
+    "id": 1439,
+    "kategorie": "Küche und Kochen",
+    "it": "infarinare",
+    "de": "in Mehl wenden"
+  },
+  {
+    "id": 1440,
+    "kategorie": "Küche und Kochen",
+    "it": "infarinato",
+    "de": "bemehlt"
+  },
+  {
+    "id": 1441,
+    "kategorie": "Küche und Kochen",
+    "it": "farcire",
+    "de": "füllen (Speisen)"
+  },
+  {
+    "id": 1442,
+    "kategorie": "Küche und Kochen",
+    "it": "farcia",
+    "de": "Füllung"
+  },
+  {
+    "id": 1443,
+    "kategorie": "Küche und Kochen",
+    "it": "farcito",
+    "de": "gefüllt"
+  },
+  {
+    "id": 1444,
+    "kategorie": "Küche und Kochen",
+    "it": "marinare",
+    "de": "marinieren"
+  },
+  {
+    "id": 1445,
+    "kategorie": "Küche und Kochen",
+    "it": "marinata",
+    "de": "Marinade"
+  },
+  {
+    "id": 1446,
+    "kategorie": "Küche und Kochen",
+    "it": "gratinare",
+    "de": "überbacken"
+  },
+  {
+    "id": 1447,
+    "kategorie": "Küche und Kochen",
+    "it": "gratinato",
+    "de": "überbacken (Eigenschaft)"
+  },
+  {
+    "id": 1448,
+    "kategorie": "Küche und Kochen",
+    "it": "frullare",
+    "de": "pürieren / mixen"
+  },
+  {
+    "id": 1449,
+    "kategorie": "Küche und Kochen",
+    "it": "frullato",
+    "de": "Mixgetränk / Shake"
+  },
+  {
+    "id": 1450,
+    "kategorie": "Küche und Kochen",
+    "it": "spremere",
+    "de": "auspressen"
+  },
+  {
+    "id": 1451,
+    "kategorie": "Küche und Kochen",
+    "it": "affumicare",
+    "de": "räuchern"
+  },
+  {
+    "id": 1452,
+    "kategorie": "Küche und Kochen",
+    "it": "affumicato",
+    "de": "geräuchert"
+  },
+  {
+    "id": 1453,
+    "kategorie": "Küche und Kochen",
+    "it": "sbucciare",
+    "de": "schälen (Obst)"
+  },
+  {
+    "id": 1454,
+    "kategorie": "Küche und Kochen",
+    "it": "buccia",
+    "de": "Schale (Obst)"
+  },
+  {
+    "id": 1455,
+    "kategorie": "Küche und Kochen",
+    "it": "pelare",
+    "de": "schälen (Gemüse)"
+  },
+  {
+    "id": 1456,
+    "kategorie": "Küche und Kochen",
+    "it": "pelati",
+    "de": "geschälte Tomaten"
+  },
+  {
+    "id": 1457,
+    "kategorie": "Küche und Kochen",
+    "it": "zuccherare",
+    "de": "zuckern"
+  },
+  {
+    "id": 1458,
+    "kategorie": "Küche und Kochen",
+    "it": "zuccherato",
+    "de": "gezuckert"
+  },
+  {
+    "id": 1459,
+    "kategorie": "Küche und Kochen",
+    "it": "lievitare",
+    "de": "gehen (Teig)"
+  },
+  {
+    "id": 1460,
+    "kategorie": "Küche und Kochen",
+    "it": "lievito",
+    "de": "Hefe / Backpulver"
+  },
+  {
+    "id": 1461,
+    "kategorie": "Küche und Kochen",
+    "it": "lievitazione",
+    "de": "Teigruhe / Gärung"
+  },
+  {
+    "id": 1462,
+    "kategorie": "Küche und Kochen",
+    "it": "congelare",
+    "de": "einfrieren"
+  },
+  {
+    "id": 1463,
+    "kategorie": "Küche und Kochen",
+    "it": "scongelare",
+    "de": "auftauen"
+  },
+  {
+    "id": 1464,
+    "kategorie": "Küche und Kochen",
+    "it": "surgelato",
+    "de": "tiefgekühlt"
+  },
+  {
+    "id": 1465,
+    "kategorie": "Küche und Kochen",
+    "it": "riscaldare",
+    "de": "aufwärmen"
+  },
+  {
+    "id": 1466,
+    "kategorie": "Küche und Kochen",
+    "it": "riscaldato",
+    "de": "aufgewärmt"
+  },
+  {
+    "id": 1467,
+    "kategorie": "Küche und Kochen",
+    "it": "raffreddare",
+    "de": "abkühlen"
+  },
+  {
+    "id": 1468,
+    "kategorie": "Küche und Kochen",
+    "it": "raffreddamento",
+    "de": "Abkühlung"
+  },
+  {
+    "id": 1469,
+    "kategorie": "Küche und Kochen",
+    "it": "assaggiare",
+    "de": "probieren / kosten"
+  },
+  {
+    "id": 1470,
+    "kategorie": "Küche und Kochen",
+    "it": "assaggio",
+    "de": "Kostprobe"
+  },
+  {
+    "id": 1471,
+    "kategorie": "Küche und Kochen",
+    "it": "apparecchiare",
+    "de": "den Tisch decken"
+  },
+  {
+    "id": 1472,
+    "kategorie": "Küche und Kochen",
+    "it": "sparecchiare",
+    "de": "den Tisch abräumen"
+  },
+  {
+    "id": 1473,
+    "kategorie": "Küche und Kochen",
+    "it": "servire",
+    "de": "servieren / dienen"
+  },
+  {
+    "id": 1474,
+    "kategorie": "Küche und Kochen",
+    "it": "servizio",
+    "de": "Service / Gedeckservice"
+  },
+  {
+    "id": 1475,
+    "kategorie": "Küche und Kochen",
+    "it": "scolare",
+    "de": "abgießen / abtropfen"
+  },
+  {
+    "id": 1476,
+    "kategorie": "Küche und Kochen",
+    "it": "sbattere",
+    "de": "schlagen (Eier)"
+  },
+  {
+    "id": 1477,
+    "kategorie": "Küche und Kochen",
+    "it": "versare",
+    "de": "eingießen"
+  },
+  {
+    "id": 1478,
+    "kategorie": "Küche und Kochen",
+    "it": "aggiungere",
+    "de": "hinzufügen"
+  },
+  {
+    "id": 1479,
+    "kategorie": "Küche und Kochen",
+    "it": "aggiunta",
+    "de": "Zugabe"
+  },
+  {
+    "id": 1480,
+    "kategorie": "Küche und Kochen",
+    "it": "montare",
+    "de": "steif schlagen"
+  },
+  {
+    "id": 1481,
+    "kategorie": "Küche und Kochen",
+    "it": "setacciare",
+    "de": "durchsieben"
+  },
+  {
+    "id": 1482,
+    "kategorie": "Küche und Kochen",
+    "it": "setaccio",
+    "de": "Mehlsieb"
+  },
+  {
+    "id": 1483,
+    "kategorie": "Küche und Kochen",
+    "it": "spalmare",
+    "de": "bestreichen"
+  },
+  {
+    "id": 1484,
+    "kategorie": "Küche und Kochen",
+    "it": "ungere",
+    "de": "einfetten"
+  },
+  {
+    "id": 1485,
+    "kategorie": "Küche und Kochen",
+    "it": "unto",
+    "de": "fettig"
+  },
+  {
+    "id": 1486,
+    "kategorie": "Küche und Kochen",
+    "it": "schiacciare",
+    "de": "zerdrücken"
+  },
+  {
+    "id": 1487,
+    "kategorie": "Küche und Kochen",
+    "it": "schiacciata",
+    "de": "flaches Fladenbrot"
+  },
+  {
+    "id": 1488,
+    "kategorie": "Demonstrativadjektive",
+    "it": "questo libro",
+    "de": "dieses Buch"
+  },
+  {
+    "id": 1489,
+    "kategorie": "Demonstrativadjektive",
+    "it": "questa casa",
+    "de": "dieses Haus"
+  },
+  {
+    "id": 1490,
+    "kategorie": "Demonstrativadjektive",
+    "it": "questi libri",
+    "de": "diese Bücher"
+  },
+  {
+    "id": 1491,
+    "kategorie": "Demonstrativadjektive",
+    "it": "queste case",
+    "de": "diese Häuser"
+  },
+  {
+    "id": 1492,
+    "kategorie": "Demonstrativadjektive",
+    "it": "questo studente",
+    "de": "dieser Student"
+  },
+  {
+    "id": 1493,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quest'anno",
+    "de": "dieses Jahr"
+  },
+  {
+    "id": 1494,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quest'estate",
+    "de": "diesen Sommer"
+  },
+  {
+    "id": 1495,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quel libro",
+    "de": "jenes Buch"
+  },
+  {
+    "id": 1496,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quello studente",
+    "de": "jener Student"
+  },
+  {
+    "id": 1497,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quello zaino",
+    "de": "jener Rucksack"
+  },
+  {
+    "id": 1498,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quello psicologo",
+    "de": "jener Psychologe"
+  },
+  {
+    "id": 1499,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quello gnomo",
+    "de": "jener Zwerg"
+  },
+  {
+    "id": 1500,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quell'amico",
+    "de": "jener Freund"
+  },
+  {
+    "id": 1501,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quell'isola",
+    "de": "jene Insel"
+  },
+  {
+    "id": 1502,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quella casa",
+    "de": "jenes Haus"
+  },
+  {
+    "id": 1503,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quella studentessa",
+    "de": "jene Studentin"
+  },
+  {
+    "id": 1504,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quei libri",
+    "de": "jene Bücher"
+  },
+  {
+    "id": 1505,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quegli amici",
+    "de": "jene Freunde"
+  },
+  {
+    "id": 1506,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quegli studenti",
+    "de": "jene Studenten"
+  },
+  {
+    "id": 1507,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quelle case",
+    "de": "jene Häuser"
+  },
+  {
+    "id": 1508,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quelle amiche",
+    "de": "jene Freundinnen"
+  },
+  {
+    "id": 1509,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quel bel giorno",
+    "de": "jener schöne Tag"
+  },
+  {
+    "id": 1510,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quell'altro libro",
+    "de": "jenes andere Buch"
+  },
+  {
+    "id": 1511,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quello è bello",
+    "de": "das da ist schön"
+  },
+  {
+    "id": 1512,
+    "kategorie": "Demonstrativadjektive",
+    "it": "quelli sono miei",
+    "de": "die da sind meine"
+  },
+  {
+    "id": 1513,
+    "kategorie": "Demonstrativadjektive",
+    "it": "codesto ufficio",
+    "de": "das Amt bei Ihnen"
+  },
+  {
+    "id": 1514,
+    "kategorie": "Demonstrativadjektive",
+    "it": "lo stesso giorno",
+    "de": "derselbe Tag"
+  },
+  {
+    "id": 1515,
+    "kategorie": "Demonstrativadjektive",
+    "it": "la stessa cosa",
+    "de": "dieselbe Sache"
+  },
+  {
+    "id": 1516,
+    "kategorie": "Demonstrativadjektive",
+    "it": "il medesimo errore",
+    "de": "der gleiche Fehler"
+  },
+  {
+    "id": 1517,
+    "kategorie": "Demonstrativadjektive",
+    "it": "una tale confusione",
+    "de": "so ein Durcheinander"
   }
 ]

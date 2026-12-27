@@ -13,8 +13,8 @@ Fünf eigenständige, baugleiche PWA-Vokabeltrainer-Apps von Klaus Tegtmeier:
 | Port (lokal) | 5052 | 5053 | 5054 | 5055 | 5056 |
 | Live-URL | https://ktpunktneu-ctrl.github.io/VokabeltrainerIT/ | https://ktpunktneu-ctrl.github.io/VokabeltrainerEN/ | — (Repo privat) | — (Repo privat) | — (Repo privat) |
 | GitHub-Repo | ktpunktneu-ctrl/VokabeltrainerIT (öffentlich) | ktpunktneu-ctrl/VokabeltrainerEN (öffentlich) | ktpunktneu-ctrl/VokabeltrainerFR (privat) | ktpunktneu-ctrl/VokabeltrainerES (privat) | ktpunktneu-ctrl/VokabeltrainerBusinessEN (privat) |
-| Vokabelanzahl | 548 (9 Kategorien) | 539 (9 Kategorien) | 539 (9 Kategorien) | 539 (9 Kategorien) | 394 (9 Kategorien, Business-Themen) |
-| App-Version | v1.9 | v1.9 | v1.9 | v1.9 | v1.9 |
+| Vokabelanzahl | 1508 (11 Kategorien) | 539 (9 Kategorien) | 539 (9 Kategorien) | 539 (9 Kategorien) | 394 (9 Kategorien, Business-Themen) |
+| App-Version | v2.0 | v1.9 | v1.9 | v1.9 | v1.9 |
 | OCR-Sprachcode | ita+deu | eng+deu | fra+deu | spa+deu | eng+deu |
 | Design | Standard (Flaggenfarben-Akzent) | Standard | Standard | Standard | **Elegant/Premium** — Navy/Gold-Palette, Serifen-Header, für Manager-Zielgruppe |
 
@@ -58,6 +58,15 @@ Alle Apps sind komplett parallel gepflegt — **jede funktionale Code-Änderung 
 - [ ] **Lernbox-Komfortpaket auf EN/FR/ES nachziehen** (siehe "Bewusste Lücke" oben) — unabhängig vom heutigen Nachtauftrag, weiterhin offen.
 
 ## Changelog (Auszug, chronologisch)
+
+### 2026-12-27: IT v2.0, großer Wortschatz (nur IT)
+
+- +80 Vokabeln je bestehender Kategorie, neu "Küche und Kochen" (219 mit Wortfamilien, 51 Verben mit Konjugation) und "Demonstrativadjektive" (38 mit Erklärung). questo/quello-Formen sind aus den Personalpronomen dorthin umgezogen.
+- Feld `erklaerung` je Vokabel: erscheint nach der Antwort im Quiz und in der Lernbox.
+- `lsMergeSeed()` reicht neue Seed-Wörter an vorhandene Installationen nach (Merker `vokabeltrainer_it_seed_stand`). Lernstand bleibt, Gelöschtes bleibt gelöscht. Neue Seed-Wörter künftig nur mit IDs oberhalb des bisherigen Maximums anlegen.
+- Antwortprüfung: Hinweise in Klammern müssen nicht mitgetippt werden.
+- EN, FR, ES und BusinessEN haben diese Code-Änderungen noch nicht.
+
 
 - **2026-08-21 (nachts, Terminal-Claude-Code):** Nachtauftrag "Schwester-Apps auf IT-Stand bringen" ausgeführt. Vor jeder Aktion Ist-Zustand frisch verifiziert (nicht nur den Auftragstext vertraut) — dabei stale `.git/index.lock`-Dateien in IT/EN/BusinessEN gefunden und entfernt (kein aktiver Git-Prozess, sicher entfernbar), sowie in BusinessEN echtes uncommittetes Lernbox-Komfortpaket entdeckt, das der Auftragstext nicht erwähnte (zuerst gesichert/committet, dann mitgemergt). Pro Repo: `feature-srs-leitner`→`main` gemergt (alle vier sauberer Fast-Forward), `.ll-row`-Fix + `CACHE`-Version-Bump angewendet, per `node --check` + Live-Test (lokaler Server, `javascript_tool`: SRS-Funktionen vorhanden, CSS korrekt, Suche/Neuanlage-Flow funktional, keine JS-Fehler) verifiziert, dann committet und gepusht. FR: Live-Test übersprungen (Port 5054 kollidiert mit dem laufenden Ellis-Fischmobil-Tool), stattdessen nur Datei+Syntax-Check — identischer Fix, an EN bereits live bestätigt. Icon-Kandidaten fürs neue BusinessEN-Logo generiert (transparent+opak), Integration bewusst zurückgestellt (zwei offene Design-Entscheidungen, siehe "Offene Punkte"). IT selbst bekam denselben Zeilenversatz-Fix zusätzlich in den zweiten lokalen Ordner (`VokabeltrainerIT_Entwurf_LernboxStart`) gepullt, da der dortige Dev-Server (Port 5052) sonst weiter die alte Version ausgeliefert hätte — beim ersten Live-Check bemerkt (Fix zeigte sich zunächst nicht, weil der falsche Ordner lief).
 - **2026-08-20:** Layout-Bug in der Lernbox behoben: Bei Einträgen mit langem/mehrzeilig umbrechendem Text (z.B. Synonym-Paare wie „cambio di casa, trascolo") wurde das kurze Gegenstück (z.B. „umzug") vertikal versetzt dargestellt, statt an der ersten Textzeile ausgerichtet zu sein. Ursache: `.ll-row{align-items:center}` zentrierte die Spalte vertikal zur gesamten (mehrzeiligen) Höhe. Fix: `align-items:flex-start` in `.ll-row` (`index.html` und `docs/index.html`), `CACHE`-Version in `static/sw.js`/`docs/sw.js` von `v46` auf `v47` erhöht, damit der Service Worker die neue Version ausliefert.
